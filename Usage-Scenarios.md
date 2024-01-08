@@ -1,7 +1,6 @@
 
-
 You can use Commander4j as a simple standalone system or configure it to work in a number of different ways. The diagrams below show some of the possibilities. A lot of effort continues to be invested in the development of the application to make it both simple to install and easy to use. The entire system is written in Java which means that it will run on any platform than supports Oracle Java 8 or higher. In addition to using Java it is also possible to use a variety of databases including mySQL, Oracle or SQL Server.<br>
-=== Standalone ===
+
 ## Standalone
 
 ![Commander4j_Config_1](https://github.com/C4J/Commander4j/assets/20553038/a1e19b05-4f3e-4f6b-b327-6af40149f68f)
@@ -9,13 +8,13 @@ You can use Commander4j as a simple standalone system or configure it to work in
 <br><br>At it's simplest you may want to run Commander4j on a single PC. In this case it will run on a locally installed database and you will enter data manually into it's database using the desktop client application. You can print Finished Goods labels and run production reports, history and so forth.<br><br>
 If you want to use Commander4j on more than 1 PC you can install the database on a server and run the Client software on any number of workstations as shown below.<br><br><br>
 
-=== Networked ===
+## Networked
 
 [[File:Commander4j Config 2.jpg]]<br>
 <br>You can generate barcodes using a laser printer or a Zebra Industrial Barcode Printer if required. In addition you can also perform some transactions using browser based remote devices such as Motorola's MC9090 wireless barcode scanner as shown here.<br>
 <br>The next extension you may want to consider is the introduction of Automatic Label Applicators to your setup. Commander4j has a database which can provide all the data necessary for an automatic labeller application to print a label. In addition standard messages exist which allow labellers to inform Commander4j about labels printed. These can then be processed automatically by Commander4j so that labels printed on the automatic labeller appear in the Commander4j database without any manual intervention.<br><br>
 
-=== Networked & Linked to Auto Labeller ===
+## Networked & Linked to Auto Labeller
 
 [[File:Commander4j Config 3.jpg]]<br>
 <br>The above diagram shows a Logopak printer linked to Commander4j. This is one of the supported printer types.<br><br>
