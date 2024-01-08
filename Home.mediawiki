@@ -1,5 +1,3 @@
-Commander4j Github wiki!
-
 * [[Overview]]
 * [[Usage Scenarios|How it's used]]
 * [[Getting Started|Installing]]
