@@ -1,7 +1,8 @@
-[[Category:Commander4j]]<br>
+
 
 You can use Commander4j as a simple standalone system or configure it to work in a number of different ways. The diagrams below show some of the possibilities. A lot of effort continues to be invested in the development of the application to make it both simple to install and easy to use. The entire system is written in Java which means that it will run on any platform than supports Oracle Java 8 or higher. In addition to using Java it is also possible to use a variety of databases including mySQL, Oracle or SQL Server.<br>
 === Standalone ===
+## Standalone
 
 ![Commander4j_Config_1](https://github.com/C4J/Commander4j/assets/20553038/a1e19b05-4f3e-4f6b-b327-6af40149f68f)
 
