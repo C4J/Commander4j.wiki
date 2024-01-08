@@ -10,7 +10,8 @@ If you want to use Commander4j on more than 1 PC you can install the database on
 
 ## Networked
 
-[[File:Commander4j Config 2.jpg]]
+![Commander4j_Config_2](https://github.com/C4J/Commander4j/assets/20553038/eedf1cdd-1826-4561-84cc-21bd434457e7)
+
 You can generate barcodes using a laser printer or a Zebra Industrial Barcode Printer if required. In addition you can also perform some transactions using browser based remote devices such as Motorola's MC9090 wireless barcode scanner as shown here.<br>
 <br>The next extension you may want to consider is the introduction of Automatic Label Applicators to your setup. Commander4j has a database which can provide all the data necessary for an automatic labeller application to print a label. In addition standard messages exist which allow labellers to inform Commander4j about labels printed. These can then be processed automatically by Commander4j so that labels printed on the automatic labeller appear in the Commander4j database without any manual intervention.<br><br>
 
