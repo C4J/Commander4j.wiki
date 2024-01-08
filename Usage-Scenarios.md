@@ -17,7 +17,7 @@ You can generate barcodes using a laser printer or a Zebra Industrial Barcode Pr
 
 ## Networked & Linked to Auto Labeller
 
-[[File:Commander4j Config 3.jpg]]
+![Commander4j_Config_3](https://github.com/C4J/Commander4j/assets/20553038/813dbd1a-539c-4a5f-89dc-f306bd0f9339)
 The above diagram shows a Logopak printer linked to Commander4j. This is one of the supported printer types.<br><br>
 The next level and perhaps the most interesting one allows Commander4j to link to an external ERP system such as SAP, TROPOS for example. Why would you want to do this ? Lets suppose for example that you have one or more factories linked to a central head office where SAP is running. If you are using SAP to print your labels in the factories and you have either a planned or unplanned SAP outage then the factory label production will stop. This is obviously not a ideal scenario. By interfacing your ERP system to Commander4j you can ensure that you have a "local" repository of critical data at each site. This would include Material Master data and Process (Works) Order data. Commander4j would then interface back to your ERP system the production data from the site. If  you ERP system is down then the data is simply buffered and will remain on the Commander4j server until the ERP system is available.<br><br>
 
