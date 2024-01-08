@@ -3,7 +3,7 @@
 You can use Commander4j as a simple standalone system or configure it to work in a number of different ways. The diagrams below show some of the possibilities. A lot of effort continues to be invested in the development of the application to make it both simple to install and easy to use. The entire system is written in Java which means that it will run on any platform than supports Oracle Java 8 or higher. In addition to using Java it is also possible to use a variety of databases including mySQL, Oracle or SQL Server.<br>
 === Standalone ===
 
-[[File:https://github-production-user-asset-6210df.s3.amazonaws.com/20553038/294879430-e3bd348b-cef5-46c4-81bf-15be3798dc2c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240108%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240108T110311Z&X-Amz-Expires=300&X-Amz-Signature=2d810d72edee49dbe8ed6824de628e69040d1b96a2eddfa56227aa5de696848b&X-Amz-SignedHeaders=host&actor_id=20553038&key_id=0&repo_id=63760735]]
+[[File:Commander4j Config 1.jpg]]<br>
 
 <br><br>At it's simplest you may want to run Commander4j on a single PC. In this case it will run on a locally installed database and you will enter data manually into it's database using the desktop client application. You can print Finished Goods labels and run production reports, history and so forth.<br><br>
 If you want to use Commander4j on more than 1 PC you can install the database on a server and run the Client software on any number of workstations as shown below.<br><br><br>
