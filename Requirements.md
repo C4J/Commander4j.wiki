@@ -15,3 +15,6 @@
 * [Zebra Mobile Scanner](https://www.zebra.com/us/en/products/mobile-computers/handheld.html?page=1)
 * [Zebra Enterprise Browser](https://www.zebra.com/us/en/software/mobile-computer-software/enterprise-browser.html)
 
+### Barcode Printer
+* [Zebra ZPL Compatible Printer](https://www.zebra.com/us/en/products/printers/industrial.html?page=1)
+
