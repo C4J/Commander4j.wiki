@@ -6,7 +6,7 @@
 
 
 ### Tomcat (Optional)
-* [Version 10.1 or above](https://tomcat.apache.org/index.html)
+* [Version 10.1 or above](https://tomcat.apache.org/index.html) or above
 
 ### Java (Optional)
 * [Java Version 17](https://www.azul.com/downloads/#zulu) (Only if Tomcat Installed)
