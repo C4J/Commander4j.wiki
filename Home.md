@@ -1,9 +1,9 @@
 * [[Overview]]
 * [[Usage Scenarios]]
-* [[Getting Started]
+* [[Getting Started]]
 * [[User Guide]]
 * [[Useful Information]]
-* [[Components]
+* [[Components]]
 * [[Utilities]]
 
 
