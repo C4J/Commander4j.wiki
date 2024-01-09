@@ -1,9 +1,9 @@
 * [[Overview]]
 * [[Usage Scenarios]]
-* [[Getting Started|Installing]]
+* [[Getting Started]
 * [[User Guide]]
 * [[Useful Information]]
-* [[Components|Behind the scenes]]
+* [[Components]
 * [[Utilities]]
-* [[:Category:Commander4j|Index]]
+
 
