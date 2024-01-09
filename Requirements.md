@@ -9,7 +9,7 @@
 * [Version 10.1 or above](https://tomcat.apache.org/index.html)
 
 ### Java (Optional)
-* Java Version 17 (Only if Tomcat Installed)
+* [Java Version 17](https://www.azul.com/downloads/#zulu) (Only if Tomcat Installed)
 
 ### Wireless Barcode Scanners (Optional)
 * Motorola (Symbol) MC92No (Recommended)
