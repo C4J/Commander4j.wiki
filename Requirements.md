@@ -11,7 +11,7 @@
 ### Java (Optional)
 * [Java Version 17](https://www.azul.com/downloads/#zulu) (Only needed if Apache Tomcat Installed)
 
-### Wireless Barcode Scanners (Optional)
+### Barcode Scanner (Optional)
 * [Zebra Mobile Scanner](https://www.zebra.com/us/en/products/mobile-computers/handheld.html?page=1)
 * [Zebra Enterprise Browser](https://www.zebra.com/us/en/software/mobile-computer-software/enterprise-browser.html)
 
