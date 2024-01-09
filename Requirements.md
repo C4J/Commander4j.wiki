@@ -12,9 +12,7 @@
 * [Java Version 17](https://www.azul.com/downloads/#zulu) (Only if Tomcat Installed)
 
 ### Wireless Barcode Scanners (Optional)
-* Motorola (Symbol) MC92No (Recommended)
-
-Zebra Enterprise Browser recommended
+* Zebra MC92No (Recommended)
 
 ### Zebra Enterprise Browser
 * Industrial (Kiosk Mode) Web Browser for Scanners
