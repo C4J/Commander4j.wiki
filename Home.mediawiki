@@ -1,5 +1,5 @@
 * [[Overview]]
-* [[Usage Scenarios|How it's used]]
+* [[Usage Scenarios]]
 * [[Getting Started|Installing]]
 * [[User Guide]]
 * [[Useful Information]]
