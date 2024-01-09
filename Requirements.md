@@ -12,7 +12,6 @@
 * [Java Version 17](https://www.azul.com/downloads/#zulu) (Only if Tomcat Installed)
 
 ### Wireless Barcode Scanners (Optional)
-* Zebra MC92No or equivalent (Recommended)
+* [Zebra Mobile Scanner](https://www.zebra.com/us/en/products/mobile-computers/handheld.html?page=1)
+* [Zebra Enterprise Browser](https://www.zebra.com/us/en/software/mobile-computer-software/enterprise-browser.html)
 
-### Zebra Enterprise Browser
-* Industrial (Kiosk Mode) Web Browser for Scanners
