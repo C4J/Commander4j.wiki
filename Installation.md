@@ -3,7 +3,7 @@
 Commander can work with [[mySQL]], [[MSSQL]] or [[Oracle]] databases. Without going into the specifics of how each database product works the following is a checklist of what needs to be done in order to prepare the database for use with Commander4j.
 
 ### [[mySQL]]
- A detailed guide showing how to install mySQL under windows can be found [[mySQL|here]].
+ A detailed guide showing how to install mySQL under windows can be found [[HERE|[here](https://dev.mysql.com/doc/mysql-installation-excerpt/8.2/en/)]].
 * Create a database/schema user account for Commander4j to use. 
 * Create a user which has the newly created database as it's default schema. 
 * Ensure that the new user has sufficient permissions to create tables/indexes/views etc.
