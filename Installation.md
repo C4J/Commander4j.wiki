@@ -12,7 +12,7 @@ Commander can work with [[mySQL]], [[MSSQL]] or [[Oracle]] databases. Without go
 * Ensure that the database is accepting remote connections (All)<br>
 * Ensure that the user is allowed to connect remotely (mySQL)<br>
 <br>
-mySQL installation guide can be found here. [http://downloads.mysql.com/docs/mysql-installation-excerpt-5.6-en.a4.pdf]
+* [mySQL installation guide can be found here](https://dev.mysql.com/doc/mysql-installation-excerpt/8.2/en/)
 
 ### [[SSQL|Microsoft SQL Server]]
  A detailed guide showing how to install MS SQL under windows can be found here [https://technet.microsoft.com/en-us/library/ms143722(v=sql.90).aspx]<br>
