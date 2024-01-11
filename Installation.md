@@ -12,10 +12,10 @@ Commander can work with [[mySQL]], [[MSSQL]] or [[Oracle]] databases. Without go
 * Ensure that the database is accepting remote connections (All)
 * Ensure that the user is allowed to connect remotely (mySQL)
 
-* [mySQL installation guide can be found here](https://dev.mysql.com/doc/mysql-installation-excerpt/8.2/en/)
 
 ### [[MS SQL|Microsoft SQL Server]]
-* [A detailed guide showing how to install MS SQL under windows can be found here](https://learn.microsoft.com/en-us/sql/database-engine/install-windows/install-sql-server?view=sql-server-ver16)
+
+ A detailed guide showing how to install MS SQL Server under windows can be found [here](https://learn.microsoft.com/en-us/sql/database-engine/install-windows/install-sql-server?view=sql-server-ver16).
 * Create a database/schema user account for Commander4j to use. 
 * Create a user which has the newly created database as it's default schema. 
 * Ensure that the new user has sufficient permissions to create tables/indexes/views etc.
