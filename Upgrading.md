@@ -23,10 +23,11 @@ Select your database from the list of hosts on the left panel and click the "Con
 
 The program will then indicate if the database needs to be upgraded.
 
-<img width="570" alt="Commander4j upgrade 6" src="https://github.com/C4J/Commander4j/assets/20553038/8e058d1d-4165-4f85-9219-efc82eccd6ec">
-
+<img width="605" alt="Commander4j upgrade 6b" src="https://github.com/C4J/Commander4j/assets/20553038/3c764538-bbf9-46aa-8730-cd4306755695">
 
 Click on the "AUTO Update DB" button to upgrade the database.
+
+<img width="570" alt="Commander4j upgrade 7" src="https://github.com/C4J/Commander4j/assets/20553038/2a3dd060-a611-4beb-98d2-d242ba3343b7">
 
 Once the update is complete the setup program will update you schema version number to the current version.<br><br>
 
