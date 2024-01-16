@@ -7,17 +7,16 @@ As shown above Commander4j setup will offer to upgrade your installation for you
 
 <img width="500" alt="Commander4j upgrade 2" src="https://github.com/C4J/Commander4j/assets/20553038/7e279e32-47ef-455d-a5d1-0ac95c2d81e7">
 
-[[File:commander4j_upgrade_path.jpg]]<br><br>
-
 Once the correct install path has been selected click on the button Next to begin the installation.<br><br>
-[[File:commander4j_upgrade_6.jpg]]<br><br>
 
 <img width="500" alt="Commander4j upgrade 3" src="https://github.com/C4J/Commander4j/assets/20553038/8b942ef0-0d21-4c32-80f7-58c23601ada6">
 
 The progress of the installation will be displayed on screen.<br><br>
-[[File:commander4j_upgrade_7.jpg]]<br><br>
 
 Once the install has completed you should run the Setup4j Utility as shown here and select the database that you want to update.<br><br>
+
+<img width="500" alt="Commander4j upgrade 4" src="https://github.com/C4J/Commander4j/assets/20553038/10f9cbdf-e24d-40bf-9194-bafe9fe37b92">
+
 
 [[File:commander4j_upgrade_1.jpg]]<br><br>
 
