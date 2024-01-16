@@ -1,1 +1,1 @@
-The most probable starting point for customising Commander4j to work the way you want is through the [System Keys], [Modules] and [Permissions]
+The most probable starting point for customising Commander4j to work the way you want is through the [[System Keys]], [[Modules]] and [[Permissions]]
