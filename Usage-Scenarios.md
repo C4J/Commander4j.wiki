@@ -3,7 +3,8 @@ You can use Commander4j as a simple standalone system or configure it to work in
 
 ## Standalone
 
-![Commander4j_Config_1](https://github.com/C4J/Commander4j/assets/20553038/a1e19b05-4f3e-4f6b-b327-6af40149f68f)
+![Commander4j_Config_1](https://github.com/C4J/Commander4j/assets/20553038/c7ec895d-002e-4c0e-aae4-f45ed0aba8b7)
+
 
 At it's simplest you may want to run Commander4j on a single PC. In this case it will run on a locally installed database and you will enter data manually into it's database using the desktop client application. You can print Finished Goods labels and run production reports, history and so forth.<br><br>
 If you want to use Commander4j on more than 1 PC you can install the database on a server and run the Client software on any number of workstations as shown below.
