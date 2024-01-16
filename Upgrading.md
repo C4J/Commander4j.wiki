@@ -2,7 +2,6 @@ Upgrading Commander4j is very simple. You can choose to uninstall the old versio
 
 <img width="500" alt="Commander4j upgrade 1" src="https://github.com/C4J/Commander4j/assets/20553038/43a0ad14-1e5e-4ec5-a7bf-563f6cec2a97">
 
-
 As shown above Commander4j setup will offer to upgrade your installation for you. If you have more than one instance of Commander4j installed (in separate directories) then I recommend you select the option "No" above and manually select the required path.<br><br>
 
 <img width="500" alt="Commander4j upgrade 2" src="https://github.com/C4J/Commander4j/assets/20553038/7e279e32-47ef-455d-a5d1-0ac95c2d81e7">
@@ -17,21 +16,9 @@ Once the install has completed you should run the Setup4j Utility as shown here 
 
 <img width="500" alt="Commander4j upgrade 4" src="https://github.com/C4J/Commander4j/assets/20553038/10f9cbdf-e24d-40bf-9194-bafe9fe37b92">
 
-
-[[File:commander4j_upgrade_1.jpg]]<br><br>
-
-[[File:commander4j_upgrade_2.jpg]]<br><br>
-
-[[File:commander4j_upgrade_3.jpg]]<br><br>
-
 The setup program will look at your current database and check the version of the application schema you are currently running. If the current application needs to make some changes you will be notified as shown above. Note that a version number of -1 indicates that no existing database schema has been found and Setup4j will perform a clean install.<br><br>
-
-[[File:commander4j_upgrade_4.jpg]]<br><br>
 
 Once the update is complete the setup program will update you schema version number to the current version.<br><br>
 
-[[File:commander4j_upgrade_5.jpg]]<br><br>
-
 In addition to recording the database version the setup routine will also record the current program version which should be used with the application. If a user subsequently tries to connect to the database using an earlier version of the application they will be presented with a warning message as shown below.<br><br>
 
-[[File:commander4j_upgrade_8.jpg]]<br><br>
