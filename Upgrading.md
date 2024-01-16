@@ -18,6 +18,9 @@ Once the install has completed you should run the Setup4j Utility as shown here 
 
 The setup program will look at your current database and check the version of the application schema you are currently running. If the current application needs to make some changes you will be notified as shown above. Note that a version number of -1 indicates that no existing database schema has been found and Setup4j will perform a clean install.<br><br>
 
+<img width="1187" alt="Commander4j upgrade 5" src="https://github.com/C4J/Commander4j/assets/20553038/363e5378-0afe-4d9b-97f3-db474086d81d">
+
+
 Once the update is complete the setup program will update you schema version number to the current version.<br><br>
 
 In addition to recording the database version the setup routine will also record the current program version which should be used with the application. If a user subsequently tries to connect to the database using an earlier version of the application they will be presented with a warning message as shown below.<br><br>
