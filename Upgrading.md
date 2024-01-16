@@ -5,6 +5,8 @@ Upgrading Commander4j is very simple. You can choose to uninstall the old versio
 
 As shown above Commander4j setup will offer to upgrade your installation for you. If you have more than one instance of Commander4j installed (in separate directories) then I recommend you select the option "No" above and manually select the required path.<br><br>
 
+<img width="500" alt="Commander4j upgrade 2" src="https://github.com/C4J/Commander4j/assets/20553038/7e279e32-47ef-455d-a5d1-0ac95c2d81e7">
+
 [[File:commander4j_upgrade_path.jpg]]<br><br>
 
 Once the correct install path has been selected click on the button Next to begin the installation.<br><br>
