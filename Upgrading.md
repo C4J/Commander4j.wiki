@@ -1,7 +1,5 @@
 Upgrading Commander4j is very simple. You can choose to uninstall the old version, or simply install the new version over the top of the existing version if you want. You database/host configuration is retained in both cases. Once you have updated the software you will need to re-run the Commander4j - Setup4j utility and tell it to configure each of the databases you have created. The Setup4j utility compares the structure of your current database against the requirements of the new version and applies any changes that are needed. The Commander4j database records the current database and program versions and will warn you if you attempt to run the application against an incompatible database.<br><br>I would recommend that you always take a backup of your database before upgrading, or you can run two databases, one for testing and one for live (Production). If you want to potentially run two different versions of Commander on the same computer then you will need to install them into different directories. Also be aware that the installer as shown in the image below does not tell you which path is being updated, so in this instance you maybe wiser to select "No" and then manually choose which directory to install Commander4j into.<br><br>
 
-![Upgrade](Commander4j upgrade 1.png)
-[[File:commander4j_upgrade.jpg]]<br><br>
 <img width="500" alt="Commander4j upgrade 1" src="https://github.com/C4J/Commander4j/assets/20553038/43a0ad14-1e5e-4ec5-a7bf-563f6cec2a97">
 
 
