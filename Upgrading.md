@@ -33,3 +33,7 @@ Once the update is complete the setup program will update you schema version num
 
 In addition to recording the database version the setup routine will also record the current program version which should be used with the application. If a user subsequently tries to connect to the database using an earlier version of the application they will be presented with a warning message as shown below.<br><br>
 
+<img width="413" alt="Commander4j upgrade 9" src="https://github.com/C4J/Commander4j/assets/20553038/90160ed1-797d-4d82-9c1c-3bb5be81461f">
+
+<img width="474" alt="Commander4j upgrade 8" src="https://github.com/C4J/Commander4j/assets/20553038/557cbed5-1091-4488-a5c5-63f2014e8fa9">
+
