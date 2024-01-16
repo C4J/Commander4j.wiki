@@ -2,6 +2,8 @@
 
 Commander can work with [[mySQL]], [[MSSQL]] or [[Oracle]] databases. Without going into the specifics of how each database product works the following is a checklist of what needs to be done in order to prepare the database for use with Commander4j.
 
+General recommendations. If we assume that your just wanting to get the application working with the least amount of work then I would recommend installing SQL Server Express for Windows based computers. For MacOS I would recommend mySQL and for Linux you have the choice of mySQL or Oracle. To be accurate most databases will work with most operating systems using Docker these days - but in the interest of simplicity I would use the previous recommendations. Apologies to any Oracle DBA's out there but I would not recommend it unless you have a lot of previous experience.
+
 ### [[mySQL]]
  A detailed guide showing how to install mySQL under windows can be found [here](https://dev.mysql.com/doc/mysql-installation-excerpt/8.2/en/).
 * Create a database/schema user account for Commander4j to use. 
@@ -16,12 +18,13 @@ Commander can work with [[mySQL]], [[MSSQL]] or [[Oracle]] databases. Without go
 ### [[MS SQL|Microsoft SQL Server]]
 
  A detailed guide showing how to install MS SQL Server under windows can be found [here](https://learn.microsoft.com/en-us/sql/database-engine/install-windows/install-sql-server?view=sql-server-ver16).
+* Enable the TCP/IP communication protocol as it maybe disabled by default.
 * Create a database/schema user account for Commander4j to use. 
 * Create a user which has the newly created database as it's default schema. 
 * Ensure that the new user has sufficient permissions to create tables/indexes/views etc.
 * Better to grant too much rather than too little initially.
-* Ensure that the database is using TCP/IP (SQL Server).
 * Ensure that the database is accepting remote connections (All)
+* Check firewall rules allow for connections
 * Ensure that the user is allowed to connect remotely (mySQL)
 
 ### [[Oracle]]
@@ -32,7 +35,8 @@ Commander can work with [[mySQL]], [[MSSQL]] or [[Oracle]] databases. Without go
 * Better to grant too much rather than too little initially.
 * Ensure that the database is using TCP/IP (SQL Server).
 * Ensure that the database is accepting remote connections (All)
-* Ensure that the user is allowed to connect remotely (mySQL)
+* Check firewall rules allow for connections
+
 ### Install Java
 * Install Java 17
   Recommend installing the JDK. 
