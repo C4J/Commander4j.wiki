@@ -12,9 +12,9 @@ Once the correct install path has been selected click on the button Next to begi
 
 The progress of the installation will be displayed on screen.<br><br>
 
-Once the install has completed you should run the Setup4j Utility as shown here and select the database that you want to update.<br><br>
-
 <img width="500" alt="Commander4j upgrade 4" src="https://github.com/C4J/Commander4j/assets/20553038/10f9cbdf-e24d-40bf-9194-bafe9fe37b92">
+
+Once the install has completed you should run the Setup4j Utility as shown here and select the database that you want to update.<br><br>
 
 The setup program will look at your current database and check the version of the application schema you are currently running. If the current application needs to make some changes you will be notified as shown above. Note that a version number of -1 indicates that no existing database schema has been found and Setup4j will perform a clean install.<br><br>
 
