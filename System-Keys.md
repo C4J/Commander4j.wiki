@@ -3,21 +3,11 @@
 System Keys are a set of global settings used by the application to determine how certain functions work. These settings will include such items as :-
 
 
-| Name | Description |
-| - | :- |
-| [All Projects](https://github.com/C4J?tab=repositories) | Overview of all Projects |
-| [Commander4j](https://github.com/C4J/Commander4j/releases) | Commander4j Core Application |
-| [Middleware](https://github.com/C4J/Commander4j-Middleware/releases) | Middleware for message translation to external systems | 
-| [AutoLab4j](https://github.com/C4J/Commander4j-AutoLab/releases) |  Automatic Label Application triggered by MODBUS |
-| [SFTP Send](https://github.com/C4J/sftpSend/releases) | Utility to send files automatically via SFTP | 
-| [SFTP Get](https://github.com/C4J/sftpGet/releases) | Utility to collect files automatically via SFTP | 
-| [Manifest](https://github.com/C4J/Manifest/releases) | Build Utility  | 
-
 | System Key | Typical Value | Description |
 | - |- | :- |
 | BATCH EXPIRY TIME | - | A flag which is used to determine how the time portion of the Expiry Date is calculated. Can be - = or + |
 | BATCH FORMAT | {YEAR1}{JULIAN_DAY}{PLANT} | Used to construct the batch number when creating/printing new Pallet Tickets (SSCC's) |
-| BATCH REGEX | Optional Regular Expression which can be used to validate the Batch Number after user has edited by hand. |
+| BATCH REGEX | - |Optional Regular Expression which can be used to validate the Batch Number after user has edited by hand. |
 | COMPANY NAME | My Company | Text that you want to appear at the top of reports. |
 | DEFAULT BATCH STATUS | Restricted | Deprecated - no longer used. Now held in Material Master record. |
 | DEFAULT HELPSET ID | Deprecated - no longer used. Help now linked to Wiki pages. |
