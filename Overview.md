@@ -1,5 +1,3 @@
-[[Category:Commander4j]]
-
 Commander4j has number of roles.<br>
 
 * Print Barcode Labels (Finished Goods - EAN 128)
