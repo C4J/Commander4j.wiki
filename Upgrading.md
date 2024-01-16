@@ -12,6 +12,8 @@ As shown above Commander4j setup will offer to upgrade your installation for you
 Once the correct install path has been selected click on the button Next to begin the installation.<br><br>
 [[File:commander4j_upgrade_6.jpg]]<br><br>
 
+<img width="500" alt="Commander4j upgrade 3" src="https://github.com/C4J/Commander4j/assets/20553038/8b942ef0-0d21-4c32-80f7-58c23601ada6">
+
 The progress of the installation will be displayed on screen.<br><br>
 [[File:commander4j_upgrade_7.jpg]]<br><br>
 
