@@ -11,8 +11,8 @@ Base data needs to be entered into the system before the application will be abl
 * [Material Types](Material_Types)
 * [Materials](Materials)
 * [Material Locations](Material_Locations)
-* Material UOMs
-* Material Batches
+* [Material UOMs](Material_UOMs)
+* [Material Batches](Material Batches)
 * Customers
 * Process Orders
 * Quality Control Reasons
