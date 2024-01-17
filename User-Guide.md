@@ -33,10 +33,14 @@ Base data needs to be entered into the system before the application will be abl
 	
 ## Pallet Enquiries
 * [Pallet Admin](Pallet_Admin)
-* Pallet History
+* [Pallet History](Pallet_History)
 
 ## Barcode Labels
-* Label Printing
+* [Pallet Label](Pallet_Label)
+* [Case Label](Case_Label)
+* [Process Order Barcode](Process_Order_Barcode)
+* [Quality Control Sample](Quality_Control_Sample)
+* [Waste Recording](Waste_Recording)
 
 ## Weight Checks
 * Weight Checks Module
