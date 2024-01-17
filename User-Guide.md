@@ -43,18 +43,18 @@ Base data needs to be entered into the system before the application will be abl
 * [Waste Recording](Waste_Recording)
 
 ## Weight Checks
-* Weight Checks Module
+* [Weight Checks Module](Weight_Checks_Module)
 
 ## Waste Reporting
-* Waste Module
+* [Waste Module](Waste_Module)
 
 ## Reports
 	
 ## Security
-* Users
-* Groups
-* Permissions
-* Audit Reports
+* [Users](Users)
+* [Groups](Groups)
+* [Permissions](Permissions)
+* [Audit Reports](Audit_Reports)
 
 ## Configuration
 * System Keys
