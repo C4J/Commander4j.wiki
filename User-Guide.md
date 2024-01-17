@@ -13,10 +13,10 @@ Base data needs to be entered into the system before the application will be abl
 * [Material Locations](Material_Locations)
 * [Material UOMs](Material_UOMs)
 * [Material Batches](Material Batches)
-* Customers
-* Process Orders
-* Quality Control Reasons
-* Quality Control Decisions
+* [Customers](Customers)
+* [Process Orders](Process_Orders)
+* [Quality Control Reasons](Quality_Control_Reasons)
+* [Quality Control Decisions](Quality_Control_Decisions)
 
 ## Label Printing
 
