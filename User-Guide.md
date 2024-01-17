@@ -7,10 +7,10 @@
 Base data needs to be entered into the system before the application will be able to be used fully. The screens listed below have been listed in the logical order they should be used.<br>
 
 * [Locations](Locations)
-* [Units of Measure](Units of Measure)
-* [Material Types](Material Types)
+* [Units of Measure](Units_of_Measure)
+* [Material Types](Material_Types)
 * [Materials](Materials)
-* [Material Locations](Material Locations)
+* [Material Locations](Material_Locations)
 * Material UOMs
 * Material Batches
 * Customers
