@@ -28,7 +28,7 @@ Base data needs to be entered into the system before the application will be abl
 * [Production Declaration - Pallet Label Printing](Production_Declaration)
 * [Production Confirmation](Production_Confirmation)
 * [Despatch](Despatch)
-* [Edit Pallet](Edit Pallet)
+* [Edit Pallet](Edit_Pallet)
 * [Quality Control](Quality_Control)
 	
 ## Pallet Enquiries
