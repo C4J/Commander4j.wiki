@@ -53,20 +53,20 @@ Base data needs to be entered into the system before the application will be abl
 * Audit Reports
 
 ## Configuration
-	* [[System Keys]]<br>
-	* [[Modules]]<br>
-	* [[Barcode Labels]]<br>
-	* [[Menu Maintenance]]<br>
-	* [[Toolbar Maintenance]]<br>
-	* [[RF Menu Maintenance]]<br>
-	* [[Language & Translations]]<br>
+* System Keys
+* Modules
+* Barcode Labels
+* Menu Maintenance
+* Toolbar Maintenance
+* RF Menu Maintenance
+* Language & Translations
 	
 ## Interfaces
-	* [[Interfaces|Interfaces Overview]]<br>
-	* [[Interface Admin]]<br>
-	* [[Message Formats]]<br>
+* Interfaces|Interfaces Overview
+* Interface Admin
+* Message Formats
 
 ## User Reports
-	* [[Report Admin Screen]]<br>
-	* [[Report Properties]]<br>
-	* [[Schema Browser]]<br>
+* Report Admin Screen
+* Report Properties
+* Schema Browser
