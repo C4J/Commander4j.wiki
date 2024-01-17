@@ -32,25 +32,25 @@ Base data needs to be entered into the system before the application will be abl
 * Quality Control
 	
 ## Enquiries
-	* [[Pallet Admin]]<br>
-	* [[Pallet History]]<br>
+* Pallet Admin
+* Pallet History
 
 ## Barcode Labels
-	* [[Label Printing]]<br>
+* Label Printing
 
 ## Weight Checks
-	* [[Weight Checks Module]]<br>
+* Weight Checks Module
 
 ## Waste Reporting
-	* [[Waste Module]]<br>
+* Waste Module
 
 ## Reports
 	
 ## Security
-	* [[Users]]<br>
-	* [[Groups]]<br>
-	* [[Permissions]]<br>
-	* [[Audit Reports]]<br>
+* Users
+* Groups
+* Permissions
+* Audit Reports
 
 ## Configuration
 	* [[System Keys]]<br>
