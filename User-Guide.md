@@ -1,16 +1,16 @@
 ## Basics
-* Starting
-* Logon
-* Navigation
+* [Starting](Starting)
+* [Logon](Logon)
+* [Navigation](Navigation)
 	
 ## Base Data
 Base data needs to be entered into the system before the application will be able to be used fully. The screens listed below have been listed in the logical order they should be used.<br>
 
-* Locations
-* Units of Measure
-* Material Types
-* Materials
-* Material Locations
+* [Locations](Locations)
+* [Units of Measure](Units of Measure)
+* [Material Types](Material Types)
+* [Materials](Materials)
+* [Material Locations](Material Locations)
 * Material UOMs
 * Material Batches
 * Customers
