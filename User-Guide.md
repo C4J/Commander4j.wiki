@@ -12,7 +12,7 @@ Base data needs to be entered into the system before the application will be abl
 * [Materials](Materials)
 * [Material Locations](Material_Locations)
 * [Material UOMs](Material_UOMs)
-* [Material Batches](Material Batches)
+* [Material Batches](Material_Batches)
 * [Customers](Customers)
 * [Process Orders](Process_Orders)
 * [Quality Control Reasons](Quality_Control_Reasons)
