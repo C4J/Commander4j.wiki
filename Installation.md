@@ -44,8 +44,6 @@ General recommendations. If we assume that your just wanting to get the applicat
 ### Install Tomcat 10.x
 * Download from [http://tomcat.apache.org/ Apache Tomcat Site]
    Ensure you download the 32/64Bit Windows Service Installer package.
-   After installation perform the following change to the standard setup.
-[[File:Tomcat Config 1.jpg]]
 
 ### Install Commander4j
 * Obtain the required installation package. 
