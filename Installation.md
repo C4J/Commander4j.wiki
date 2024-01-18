@@ -55,7 +55,7 @@ General recommendations. If we assume that your just wanting to get the applicat
   When commander is initially installed you will find a number of dummy database connections are already defined. You may find it easier to amend 
   one of these rather than create a new connection. To manage the database connections you should run [[Setup4j]] from the Commander4j program shortcuts. 
 
-* [[Configuration|Database Configuration]]
+### Configuration
 
 The 1st step is to install and/or identify the database software that you plan to use with Commander4j. As mentioned previously this can be mySQL, Microsoft SQL Server (including SQL Express) or Oracle (including XE).
 
