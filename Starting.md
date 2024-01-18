@@ -4,3 +4,5 @@ Once you have installed the core application you will see some of these icons. T
 
 If you have not yet created a database for Commander4j you will need to install one of the supported databases and then create the database which Commander4j can use.
 
+For a list of supported databases check out the [Installation](Installation) instructions
+
