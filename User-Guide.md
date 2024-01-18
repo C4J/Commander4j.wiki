@@ -58,12 +58,12 @@ Base data needs to be entered into the system before the application will be abl
 
 ## Configuration
 * [System Keys](System-Keys)
-* Modules
-* Barcode Labels
-* Menu Maintenance
-* Toolbar Maintenance
-* RF Menu Maintenance
-* Language & Translations
+* [Modules](Modules)
+* [Barcode Labels](Barcode_Labels)
+* [Menu Maintenance](Menu_Maintenance)
+* [Toolbar Maintenance](Toolbar_Maintenance)
+* [Scanner Menu Maintenance](Scanner_Menu_Maintenance)
+* [Language & Translations](Language_Translations)
 	
 ## Interfaces
 * Interfaces|Interfaces Overview
