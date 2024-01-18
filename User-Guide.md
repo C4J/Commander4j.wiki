@@ -66,11 +66,11 @@ Base data needs to be entered into the system before the application will be abl
 * [Language & Translations](Language_Translations)
 	
 ## Interfaces
-* Interfaces|Interfaces Overview
-* Interface Admin
-* Message Formats
+* [Interfaces Overview](Interfaces_Overview)
+* [Interface Admin](Interface_Admin)
+* [Message Formats](Message_Formats)
 
 ## User Reports
-* Report Admin Screen
-* Report Properties
-* Schema Browser
+* [Report Admin](Report_Admin)
+* [Report Properties](Report_Properties)
+* [Schema Browser](Schema_Browser)
