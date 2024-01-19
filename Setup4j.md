@@ -4,3 +4,7 @@
 <br><br>
 When you first install C4J and run the Setup4j program you will see some examples of database connections (sometimes referred to has hosts).
 
+Note that none of the examples will be able to connect to a database - they are there purely as examples of what kind of information you may want to populate for each type of database.
+
+
+
