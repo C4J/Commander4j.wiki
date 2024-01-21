@@ -25,7 +25,7 @@ Base data needs to be entered into the system before the application will be abl
 
 ## Transactions
 
-* [[Production Declaration]]
+* [[Production Declaration]] (Pallet Label Printing)
 * [[Production Confirmation]]
 * [Despatch](Despatch)
 * [Edit Pallet](Edit_Pallet)
