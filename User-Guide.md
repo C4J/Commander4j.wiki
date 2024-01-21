@@ -6,17 +6,17 @@
 ## Base Data
 Base data needs to be entered into the system before the application will be able to be used fully. The screens listed below have been listed in the logical order they should be used.<br>
 
-* [Locations](Locations)
-* [[Units of Measure]]
-* [[Material Types]]
-* [[Materials]]
-* [[Material Locations]]
-* [[Material UOMs]]
+* [[Customers]]
+* [[Locations]]
 * [[Material Batches]]
-* [Customers](Customers)
+* [[Material Locations]]
+* [[Material Types]]
+* [[Material UOMs]]
+* [[Materials]]
 * [[Process Orders]]
-* [[Quality Control Reasons]]
 * [[Quality Control Decisions]]
+* [[Quality Control Reasons]]
+* [[Units of Measure]]
 
 ## Label Printing
 
