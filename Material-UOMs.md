@@ -14,5 +14,6 @@ Click on the UOM Conversions button.
 <br><br>
 A table then appears which allows you to define each Unit of Measure which is needed for the Material and the quantity of "Base UOMs" which that unit equates to. You will see that the Base Unit is defined within the main material screen.
 <br><br>
-
+The following illustrates an example material and how the values relate. You should note that each unit can also have the appropriate EAN-128 GTIN code recorded against it. This will be used by the Case and Pallet printing modules.
+<br><br>
 <img width="857" alt="Material_UOM5" src="https://github.com/C4J/Commander4j/assets/20553038/852d0adf-4177-4005-a04d-99f552b76418">
