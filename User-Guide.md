@@ -10,7 +10,7 @@ Base data needs to be entered into the system before the application will be abl
 * [Units of Measure](Units_of_Measure)
 * [Material Types](Material_Types)
 * [Materials](Materials)
-* [Material Locations](Material_Locations)
+* [[Material Locations]]
 * [Material UOMs](Material_UOMs)
 * [[Material Batches]]
 * [Customers](Customers)
