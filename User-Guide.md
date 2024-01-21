@@ -8,7 +8,7 @@ Base data needs to be entered into the system before the application will be abl
 
 * [Locations](Locations)
 * [Units of Measure](Units_of_Measure)
-* [Material Types](Material_Types)
+* [[Material Types]]
 * [Materials](Materials)
 * [[Material Locations]]
 * [Material UOMs](Material_UOMs)
