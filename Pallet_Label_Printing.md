@@ -8,7 +8,6 @@ If you have a Zebra compatible barcode printer you can amend the configuration s
 
 The following screens show how to change the report type. You can also create your own layout but that will be described in a different page.
 
-<br><br>
 <img width="638" alt="Module_Admin_Menu" src="https://github.com/C4J/Commander4j/assets/20553038/410f1603-8f38-4298-a38c-5676be1a09b9">
 <br><br>
 <img width="563" alt="Module_Admin1" src="https://github.com/C4J/Commander4j/assets/20553038/f564a448-84c5-4c64-93b7-273b9245229d">
