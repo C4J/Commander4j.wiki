@@ -14,7 +14,7 @@ Base data needs to be entered into the system before the application will be abl
 * [Material UOMs](Material_UOMs)
 * [[Material Batches]]
 * [Customers](Customers)
-* [Process Orders](Process_Orders)
+* [[Process Orders]]
 * [Quality Control Reasons](Quality_Control_Reasons)
 * [Quality Control Decisions](Quality_Control_Decisions)
 
