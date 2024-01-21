@@ -33,7 +33,7 @@ Base data needs to be entered into the system before the application will be abl
 	
 ## Pallet Enquiries
 * [Pallet Admin](Pallet_Admin)
-* [Pallet History](Pallet_History)
+* [[Pallet History]]
 
 ## Barcode Labels
 * [Pallet Label](Pallet_Label)
