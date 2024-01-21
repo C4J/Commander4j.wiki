@@ -11,7 +11,8 @@ To setup this information use the Material Admin screen to edit the required mat
 Click on the UOM Conversions button.
 <br><br>
 <img width="731" alt="Material_UOM4" src="https://github.com/C4J/Commander4j/assets/20553038/d9d1f952-183a-463c-b278-3d268b8e827e">
-
+<br><br>
+A table then appears which allows you to define each Unit of Measure which is needed for the Material and the quantity of "Base UOMs" which that unit equates to. You will see that the Base Unit is defined within the main material screen.
 <br><br>
 
 <img width="857" alt="Material_UOM5" src="https://github.com/C4J/Commander4j/assets/20553038/852d0adf-4177-4005-a04d-99f552b76418">
