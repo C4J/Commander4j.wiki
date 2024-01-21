@@ -1,14 +1,13 @@
+These screens allow you to define the Units of Measure which can be used with each material. 
 
-<img width="983" alt="Material_UOM1" src="https://github.com/C4J/Commander4j/assets/20553038/ddeac491-8a05-4e84-9320-4d2173907cea">
-
-
+A typical scenario where you would want to be able to convert from one unit of measure into another would be during the manufacturing process. The production line is asked to produce 1000 cases, however they need to convert that into individual items which could be many more. For example if they need 1000 cases but each case contains 4 each's then that means they need to manufacture 4000 each's. On the packing line they put cases onto pallets and the software needs to know how many each's will be on each pallet.
 <br><br>
-
+<img width="983" alt="Material_UOM1" src="https://github.com/C4J/Commander4j/assets/20553038/ddeac491-8a05-4e84-9320-4d2173907cea">
+<br><br>
+To setup this information use the Material Admin screen to edit the required material as shown above.
 <img width="667" alt="Material_UOM2" src="https://github.com/C4J/Commander4j/assets/20553038/aa80bb2d-639e-4404-934a-60d3b7ff3b73">
 
-
 <br><br>
-
 
 <img width="731" alt="Material_UOM4" src="https://github.com/C4J/Commander4j/assets/20553038/d9d1f952-183a-463c-b278-3d268b8e827e">
 
