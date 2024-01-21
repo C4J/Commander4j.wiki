@@ -20,7 +20,7 @@ Base data needs to be entered into the system before the application will be abl
 
 ## Label Printing
 
-* [Pallet Label Printing](Pallet_Label_Printing)
+* [[Pallet Label Printing]]
 * [Case Label Printing](Case_Label_Printing)
 
 ## Transactions
