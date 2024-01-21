@@ -2,8 +2,7 @@ For the actual steps to print a label you should see the [Production Declaration
 
 However you should be aware that there are two main methods for the application to send data to a printer which depends on the type of printer or labeller that you want to use.
 <br><br>
-<img width="638" alt="Module_Admin_Menu" src="https://github.com/C4J/Commander4j/assets/20553038/44b3e439-5c60-4af0-ab90-9c95eb920286">
-
+<img width="638" alt="Module_Admin_Menu" src="https://github.com/C4J/Commander4j/assets/20553038/410f1603-8f38-4298-a38c-5676be1a09b9">
 <br><br>
 <img width="563" alt="Module_Admin1" src="https://github.com/C4J/Commander4j/assets/20553038/f564a448-84c5-4c64-93b7-273b9245229d">
 <br><br>
