@@ -14,7 +14,8 @@ The screens below show how to switch pallet label types and reports. You should 
 
 <img width="563" alt="Module_Admin1" src="https://github.com/C4J/Commander4j/assets/20553038/f564a448-84c5-4c64-93b7-273b9245229d">
 <br><br>
-
+Select the report called "RPT_PALLET_LABEL" and click on the edit button.
+<br><br>
 <img width="652" alt="Module_Pallet_Report1" src="https://github.com/C4J/Commander4j/assets/20553038/c7360fab-c6f2-483e-b241-3772cbc1e8fc">
 <br><br>
 
