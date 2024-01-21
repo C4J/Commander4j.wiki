@@ -7,7 +7,7 @@
 Base data needs to be entered into the system before the application will be able to be used fully. The screens listed below have been listed in the logical order they should be used.<br>
 
 * [Locations](Locations)
-* [Units of Measure](Units_of_Measure)
+* [[Units of Measure]]
 * [[Material Types]]
 * [Materials](Materials)
 * [[Material Locations]]
