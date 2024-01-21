@@ -68,7 +68,7 @@ The 1st step is to install and/or identify the database software that you plan t
  You should then notice that the b6web directory has been created under WebApps.
  Now update the list of hosts that the web application can connect to by :-
  Copy (overwrite) the existing hosts file by copying  "Commander4j\xml\hosts\hosts.xml" into "Tomcat 8\WebApps\b4web\xml\hosts"
- You can now confirm that this is working by opening the url http://servername:8080/b4web/
+ You can now confirm that this is working by opening the url http://servername:8080/b6web/
 
 ### Create Commander4j Services
    See [[Commander4j Interface Services Install]]
