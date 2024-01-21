@@ -1,6 +1,11 @@
 For the actual steps to print a label you should see the [Production Declaration](Production_Declaration) documentation.
 
 However you should be aware that there are two main methods for the application to send data to a printer which depends on the type of printer or labeller that you want to use.
+
+The default config after installing will be a label which can be sent to any standard desktop printer and has the advantage that when you print the label you have the option of displaying the label on screen.
+
+If you have a Zebra compatible barcode printer you can amend the configuration so that it sends ZPL commands to that printer. This will be faster to print and the quality of the barcode will be better.
+
 <br><br>
 <img width="638" alt="Module_Admin_Menu" src="https://github.com/C4J/Commander4j/assets/20553038/410f1603-8f38-4298-a38c-5676be1a09b9">
 <br><br>
