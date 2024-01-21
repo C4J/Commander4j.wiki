@@ -32,7 +32,7 @@ Base data needs to be entered into the system before the application will be abl
 * [Quality Control](Quality_Control)
 	
 ## Pallet Enquiries
-* [Pallet Admin](Pallet_Admin)
+* [[Pallet Admin]]
 * [[Pallet History]]
 
 ## Barcode Labels
