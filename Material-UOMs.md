@@ -6,7 +6,7 @@ A typical scenario where you would want to be able to convert from one unit of m
 <br><br>
 To setup this information use the Material Admin screen to edit the required material as shown above.
 <br><br>
-<img width="667" alt="Material_UOM2" src="https://github.com/C4J/Commander4j/assets/20553038/aa80bb2d-639e-4404-934a-60d3b7ff3b73">
+<img width="667" alt="Material_UOM2" src="https://github.com/C4J/Commander4j/assets/20553038/2625c4b3-8257-41f2-8ec1-3c37b65ba022">
 <br><br>
 Click on the UOM Conversions button.
 <br><br>
