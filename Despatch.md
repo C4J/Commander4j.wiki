@@ -7,7 +7,7 @@ Some functionality is only available on the desktop version of the software.
 
 <img width="855" alt="Despatch1" src="https://github.com/C4J/Commander4j/assets/20553038/d99a9d32-a657-4930-82db-7cc5689ed8d1">
 <br><br>
-In the screen above you will see on the left a list of Despatch Numbers.
+The despatch screen can be broken down into the sections marked below. 
 <br><br>
 <img width="855" alt="Despatch3" src="https://github.com/C4J/Commander4j/assets/20553038/59aeaff4-5633-43be-8509-c8a0361cf51c">
 
