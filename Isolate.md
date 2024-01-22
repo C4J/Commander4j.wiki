@@ -31,10 +31,12 @@ This decision is associated with a status of Restricted.
 The Location record can be setup to permit or block pallets from being moved into it depending on the Pallet and Batch Status
 <br><br>
 <img width="855" alt="MHN5" src="https://github.com/C4J/Commander4j/assets/20553038/cddd1d95-450c-447e-b34f-f9e8476bcd15">
-
+<br><br>
+In the above screen a pallet which is blocked is prevented from being added to a despatch.
 <br><br>
 <img width="856" alt="MHN6" src="https://github.com/C4J/Commander4j/assets/20553038/acb6b878-42e5-40f8-a358-0b69ca1beb36">
-
+<br><br>
+In this screen a pallet was added to the despatch while unrestricted and then its status changed to restricted. It was then impossible to confirm the despatch with a blocked pallet on it. The solution would be to remove the pallet or change its status.
 <br><br>
 
 
