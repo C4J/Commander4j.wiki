@@ -2,6 +2,6 @@ There are always instances where problems occur during the manufacturing process
 <br><br>
 <img width="989" alt="MHN1" src="https://github.com/C4J/Commander4j/assets/20553038/16f9ab21-cb8a-45bd-9579-325fb7ac92f4">
 <br><br>
-Commander4j has an Isolation screen which allows you to record a quality control concern/incident and associate all the pallets which are effected.
+Commander4j has an Isolation screen which allows you to record a quality control concern/incident and associate all the pallets which are affected. On the above screen you will see an example Isolation and the system generated unique id which is referred to as a MHN (Master Hold Notice).
 <br><br>
 <img width="1170" alt="MHN2" src="https://github.com/C4J/Commander4j/assets/20553038/af433624-c3b7-4b1d-ac5d-5c69bb2cebed">
