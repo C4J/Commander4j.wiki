@@ -22,7 +22,8 @@ This decision is associated with a status of Unrestricted.
 <br>
 This decision is associated with a status of Restricted.
 <br><br>
-<img width="543" alt="MHN_Location_Status" src="https://github.com/C4J/Commander4j/assets/20553038/99116e79-dc5a-4c09-bb0d-026882073236">
+<img width="485" alt="MHN_Location_Status" src="https://github.com/C4J/Commander4j/assets/20553038/2b81aefa-b8a8-41e7-9b2f-0cde04bf158d">
+
 <br>
 The Location record can be setup to permit or block pallets from being moved into it depending on the Pallet and Batch Status
 
