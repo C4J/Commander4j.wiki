@@ -12,8 +12,9 @@ Each SSCC attached to the MHN can then be checked and a [Quality Control Decisio
 <br><br>
 <img width="1015" alt="MHN3" src="https://github.com/C4J/Commander4j/assets/20553038/f814d8b4-a730-4c23-a454-8189f192e8ba">
 <br><br>
+Adding Pallets to an Isolation (MHN) is done by clicking on the Add button and then using the screen shown below to select the Pallets in the database using whatever criteria you want.
+<br><br>
 <img width="1002" alt="MHN4" src="https://github.com/C4J/Commander4j/assets/20553038/b3f17c01-29f5-4877-8f87-394bf3179362">
-
 <br><br>
 Assigning a decision to a SSCC in the Isolation module will also update the Pallet Status. This means that a Pallet can be blocked from moving or despatching.
 <br><br>
@@ -26,7 +27,6 @@ This decision is associated with a status of Unrestricted.
 This decision is associated with a status of Restricted.
 <br><br>
 <img width="485" alt="MHN_Location_Status" src="https://github.com/C4J/Commander4j/assets/20553038/2b81aefa-b8a8-41e7-9b2f-0cde04bf158d">
-
 <br>
 The Location record can be setup to permit or block pallets from being moved into it depending on the Pallet and Batch Status
 
