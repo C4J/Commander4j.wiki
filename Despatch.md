@@ -10,9 +10,6 @@ Some functionality is only available on the desktop version of the software.
 The despatch screen can be broken down into the sections marked below. 
 <br><br>
 <img width="854" alt="Despatch3" src="https://github.com/C4J/Commander4j/assets/20553038/80bfdebe-c17b-47ac-b5c0-32bd51190ef1">
-
-<img width="856" alt="Despatch3" src="https://github.com/C4J/Commander4j/assets/20553038/f6237303-24b7-4a14-86c3-c4e330e2c494">
-
 <br><br>
 <img width="929" alt="Despatch2" src="https://github.com/C4J/Commander4j/assets/20553038/358a95e3-0783-4b54-a39a-c624e0849b0c">
 <br><br>
