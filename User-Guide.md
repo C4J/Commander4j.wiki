@@ -44,10 +44,10 @@ Base data needs to be entered into the system before the application will be abl
 * [[Waste Recording]]
 
 ## Weight Checks
-* [Weight Checks Module](Weight_Checks_Module)
+* [[Weight Checks Module]]
 
 ## Waste Reporting
-* [Waste Module](Waste_Module)
+* [[Waste Module]])
 
 ## Reports
 	
@@ -58,20 +58,20 @@ Base data needs to be entered into the system before the application will be abl
 * []Permissions]]
 
 ## Configuration
-* [System Keys](System-Keys)
-* [Modules](Modules)
-* [Barcode Labels](Barcode_Labels)
-* [Menu Maintenance](Menu_Maintenance)
-* [Toolbar Maintenance](Toolbar_Maintenance)
-* [Scanner Menu Maintenance](Scanner_Menu_Maintenance)
-* [Language & Translations](Language_Translations)
+* [[System Keys]]
+* [[Modules]]
+* [[Barcode Labels]]
+* [[Menu Maintenance]]
+* [[Toolbar Maintenance]]
+* [[Scanner Menu Maintenance]]
+* [[Language & Translations]]
 	
 ## Interfaces
-* [Interfaces Overview](Interfaces_Overview)
-* [Interface Admin](Interface_Admin)
-* [Message Formats](Message_Formats)
+* [[Interfaces Overview]]
+* [[Interface Admin]]
+* [[Message Formats]]
 
 ## User Reports
-* [Report Admin](Report_Admin)
-* [Report Properties](Report_Properties)
-* [Schema Browser](Schema_Browser)
+* [[Report Admin]]
+* [[Report Properties]]
+* [[Schema Browser]]
