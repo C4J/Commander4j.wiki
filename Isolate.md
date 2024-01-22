@@ -1,3 +1,7 @@
 There are always instances where problems occur during the manufacturing process and when this happens you may want to isolate any finished goods which are effected - pending quality control investigation.
 <br><br>
 <img width="989" alt="MHN1" src="https://github.com/C4J/Commander4j/assets/20553038/16f9ab21-cb8a-45bd-9579-325fb7ac92f4">
+<br><br>
+Commander4j has an Isolation screen which allows you to record a quality control concern/incident and associate all the pallets which are effected.
+<br><br>
+<img width="1170" alt="MHN2" src="https://github.com/C4J/Commander4j/assets/20553038/af433624-c3b7-4b1d-ac5d-5c69bb2cebed">
