@@ -9,4 +9,7 @@ If you add/edit a MHN you will see all the Pallets (SSCC's) which have been assi
 <img width="1170" alt="MHN2" src="https://github.com/C4J/Commander4j/assets/20553038/af433624-c3b7-4b1d-ac5d-5c69bb2cebed">
 <br><br>
 Each SSCC attached to the MHN can then be checked and a [Quality Control Decision](https://github.com/C4J/Commander4j/wiki/Quality-Control-Decisions) applied to it.
+<br><br>
+<img width="1015" alt="MHN3" src="https://github.com/C4J/Commander4j/assets/20553038/f814d8b4-a730-4c23-a454-8189f192e8ba">
+
 
