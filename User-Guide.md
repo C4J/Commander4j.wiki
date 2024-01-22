@@ -47,7 +47,7 @@ Base data needs to be entered into the system before the application will be abl
 * [[Weight Checks Module]]
 
 ## Waste Reporting
-* [[Waste Module]])
+* [[Waste Module]]
 
 ## Reports
 	
