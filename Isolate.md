@@ -12,6 +12,9 @@ Each SSCC attached to the MHN can then be checked and a [Quality Control Decisio
 <br><br>
 <img width="1015" alt="MHN3" src="https://github.com/C4J/Commander4j/assets/20553038/f814d8b4-a730-4c23-a454-8189f192e8ba">
 <br><br>
+<img width="1002" alt="MHN4" src="https://github.com/C4J/Commander4j/assets/20553038/b3f17c01-29f5-4877-8f87-394bf3179362">
+
+<br><br>
 Assigning a decision to a SSCC in the Isolation module will also update the Pallet Status. This means that a Pallet can be blocked from moving or despatching.
 <br><br>
 <img width="689" alt="MHN_Decisions2" src="https://github.com/C4J/Commander4j/assets/20553038/9f7f10db-35da-4d7d-9941-8d1b8be0cd1a">
