@@ -1,3 +1,10 @@
+Commander4j has a Despatch transaction which is used to move pallets between locations and print the necessary documentation. 
+There are two ways to access this functionality, the desktop application and the hand held scanner. Both user interfaces are shown in the following screen dumps.
+
+The mobile scanner solution is the most convenient method for loading a vehicle with pallets as the operator can scan the SSCC of the pallet as its being moved / loaded onto a vehicle.
+
+Some functionality is only available on the desktop version of the software.
+
 <img width="855" alt="Despatch1" src="https://github.com/C4J/Commander4j/assets/20553038/d99a9d32-a657-4930-82db-7cc5689ed8d1">
 <br><br>
 <img width="929" alt="Despatch2" src="https://github.com/C4J/Commander4j/assets/20553038/358a95e3-0783-4b54-a39a-c624e0849b0c">
