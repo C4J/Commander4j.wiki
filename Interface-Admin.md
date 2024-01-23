@@ -1,3 +1,9 @@
+The Interface Admin screen allows you to setup both inbound and outbound messages within Commander4j. An example of a message which might be going into C4J from an external system (inbound) would be Material Master and/or Process Order.
+
+An example of a output (outbound) message would be a Production Declaration - a message to an external system to tell it that a pallet has been made.
+
+The Interfacing menu options can be accessed using the menu shown below. However you should note that some messages will require additional settings in other screens. Continue reading for more information.
+
 <img width="340" alt="Interface_Admin0" src="https://github.com/C4J/Commander4j/assets/20553038/755021c4-64eb-42cc-a3d0-eabbc0111438">
 <br><br>
 
