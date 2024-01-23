@@ -22,4 +22,6 @@ Some messages will only be produced if they meet additional criteria. If you loo
 <img width="488" alt="Interface_Admin3" src="https://github.com/C4J/Commander4j/assets/20553038/20099e01-231d-4077-85a4-6943cf7beafa">
 <br><br>
 
+You can monitor the status of messages using the Interface Log screen. 
+
 <img width="1000" alt="Interface_Admin4" src="https://github.com/C4J/Commander4j/assets/20553038/b152e662-3b26-4e4a-9438-35d1cc18b8ea">
