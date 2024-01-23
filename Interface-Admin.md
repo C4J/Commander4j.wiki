@@ -6,7 +6,6 @@ The Interfacing menu options can be accessed using the menu shown below. However
 
 <img width="340" alt="Interface_Admin0" src="https://github.com/C4J/Commander4j/assets/20553038/755021c4-64eb-42cc-a3d0-eabbc0111438">
 <br><br>
-
 The Admin screen below allows you to add or remove message types.
 
 <img width="975" alt="Interface_Admin1" src="https://github.com/C4J/Commander4j/assets/20553038/e35dcb01-b75d-4ef7-bab0-fb11dcb83bd6">
