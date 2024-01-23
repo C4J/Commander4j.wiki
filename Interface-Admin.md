@@ -12,7 +12,7 @@ The Admin screen below allows you to add or remove message types.
 <img width="975" alt="Interface_Admin1" src="https://github.com/C4J/Commander4j/assets/20553038/e35dcb01-b75d-4ef7-bab0-fb11dcb83bd6">
 <br><br>
 
-If you look at the settings for a message you will see a simple screen which specifies the input or output path where the messages will be located.
+If you look at the settings for a message you will see a simple screen which specifies the input or output path where the messages will be located. Most messages will be in XML format which is the most flexible format. The Despatch message can also support EANCOM as shown here.
 
 <img width="706" alt="Interface_Admin2" src="https://github.com/C4J/Commander4j/assets/20553038/d263b741-be4c-44c1-a3a5-a3fb155819ce">
 <br><br>
