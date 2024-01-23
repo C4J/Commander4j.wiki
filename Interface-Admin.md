@@ -4,7 +4,6 @@ An example of a output (outbound) message would be a Production Declaration - a 
 
 The Interfacing menu options can be accessed using the menu shown below. However you should note that some messages will require additional settings in other screens. Continue reading for more information.
 
-
 <img width="340" alt="Interface_Admin0" src="https://github.com/C4J/Commander4j/assets/20553038/755021c4-64eb-42cc-a3d0-eabbc0111438">
 <br><br>
 
