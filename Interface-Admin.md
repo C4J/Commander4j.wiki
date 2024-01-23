@@ -1,0 +1,24 @@
+The Interface Admin screen allows you to setup both inbound and outbound messages within Commander4j. An example of a message which might be going into C4J from an external system (inbound) would be Material Master and/or Process Order.
+
+An example of a output (outbound) message would be a Production Declaration - a message to an external system to tell it that a pallet has been made.
+
+The Interfacing menu options can be accessed using the menu shown below. However you should note that some messages will require additional settings in other screens. Continue reading for more information.
+
+<img width="340" alt="Interface_Admin0" src="https://github.com/C4J/Commander4j/assets/20553038/755021c4-64eb-42cc-a3d0-eabbc0111438">
+<br><br>
+
+The Admin screen below allows you to add or remove message types.
+
+<img width="975" alt="Interface_Admin1" src="https://github.com/C4J/Commander4j/assets/20553038/e35dcb01-b75d-4ef7-bab0-fb11dcb83bd6">
+<br><br>
+
+If you look at the settings for a message you will see a simple screen which specifies the input or output path where the messages will be located. Most messages will be in XML format which is the most flexible format. The Despatch message can also support EANCOM as shown here.
+
+<img width="706" alt="Interface_Admin2" src="https://github.com/C4J/Commander4j/assets/20553038/96714e9c-7a7a-400b-8583-7a17deab6210">
+
+<br><br>
+
+<img width="488" alt="Interface_Admin3" src="https://github.com/C4J/Commander4j/assets/20553038/20099e01-231d-4077-85a4-6943cf7beafa">
+<br><br>
+
+<img width="1000" alt="Interface_Admin4" src="https://github.com/C4J/Commander4j/assets/20553038/b152e662-3b26-4e4a-9438-35d1cc18b8ea">
