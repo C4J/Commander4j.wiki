@@ -17,6 +17,7 @@ If you look at the settings for a message you will see a simple screen which spe
 <img width="706" alt="Interface_Admin2" src="https://github.com/C4J/Commander4j/assets/20553038/96714e9c-7a7a-400b-8583-7a17deab6210">
 
 <br><br>
+Some messages will only be produced if they meet additional criteria. If you look at the Locations table for example you will see there are a number of checkbox's which determine of a message will be produced for that location.
 
 <img width="488" alt="Interface_Admin3" src="https://github.com/C4J/Commander4j/assets/20553038/20099e01-231d-4077-85a4-6943cf7beafa">
 <br><br>
