@@ -55,7 +55,7 @@ Base data needs to be entered into the system before the application will be abl
 * [[Audit Reports]]
 * [[Groups]]
 * [[Users]]
-* []Permissions]]
+* [[Permissions]]
 
 ## Configuration
 * [[System Keys]]
