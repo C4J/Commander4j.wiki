@@ -6,7 +6,7 @@
 ### Database (Required) 
 * [mySQL](https://github.com/C4J/Commander4j/wiki/Installation#mysql)
 * [MSSQL](https://github.com/C4J/Commander4j/wiki/Installation#ms-sql)
-* [[Oracle]]
+* [Oracle](https://github.com/C4J/Commander4j/wiki/Installation#oracle)
 
 
 ### Web Server for Mobile Scanners
