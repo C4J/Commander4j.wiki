@@ -1,3 +1,7 @@
+### Operating System 
+* Windows 10 or 11 (32bit or 64bit)
+* MacOS (Intel or Apple Silicon)
+* Linux (_Separate install of Java 17 required_) 
 
 ### Database (Required) 
 * [[mySQL]]
