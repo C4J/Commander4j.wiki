@@ -5,7 +5,7 @@
 
 ### Database (Required) 
 * [mySQL](https://github.com/C4J/Commander4j/wiki/Installation#mysql)
-* [[MSSQL]]
+* [MSSQL](https://github.com/C4J/Commander4j/wiki/Installation#ms-sql)
 * [[Oracle]]
 
 
