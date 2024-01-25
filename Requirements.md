@@ -9,7 +9,7 @@
 * [[Oracle]]
 
 
-### Tomcat (Optional)
+### Web Server for Mobile Scanners
 * [Apache Tomcat](https://tomcat.apache.org/index.html) Version 10.1 or above
 
 ### Java (Optional)
