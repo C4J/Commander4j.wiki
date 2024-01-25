@@ -4,7 +4,7 @@
 * Linux (_Separate install of Java 17 required_) 
 
 ### Database (Required) 
-* [[mySQL]]
+* [mySQL](https://github.com/C4J/Commander4j/wiki/Installation#mysql)
 * [[MSSQL]]
 * [[Oracle]]
 
