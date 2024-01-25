@@ -13,7 +13,7 @@
 * [Apache Tomcat](https://tomcat.apache.org/index.html) Version 10.1 or above
 
 ### Java (Optional)
-* [Java JDK](https://www.azul.com/downloads/#zulu) (Version 17 - Only needed if Apache Tomcat Installed)
+* [Java JDK](https://www.azul.com/downloads/#zulu) (Version 17 - Needed for Linux installs or Web Server)
 
 ### Barcode Scanner (Optional)
 * [Zebra Mobile Scanner](https://www.zebra.com/us/en/products/mobile-computers/handheld.html?page=1)
