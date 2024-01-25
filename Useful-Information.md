@@ -1,2 +1,2 @@
-Folder Structure
-Labels
+* Folder Structure
+* Labels
