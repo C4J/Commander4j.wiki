@@ -5,4 +5,8 @@ The above screen is used to print Pallet Labels (labels which include a unique S
 There are two methods to print a label depending on the type or printer/labeller that you want to use and this is described in the [[Pallet Label Printing]] page.
 
 <br><br>
+| Field | Description |
+| - | :- |
+| 1 | Process Order or Works Order Number can be typed in or picked using the lookup button |
+| 1 | Process Order or Works Order Number can be typed in or picked using the lookup button |
 
