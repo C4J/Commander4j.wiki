@@ -11,4 +11,5 @@ There are two methods to print a label depending on the type or printer/labeller
 | 2 | Process Order Status is shown in $\color{red}{\textsf{RED}}$ if the order is closed. |
 | 3 | Date of Manufacture will default to the computers system clock but you can amend it manually if necessary. The expiry date of the pallet is calculated by adding the shelf life to the date of manufacture. |
 | 4 | The screen determines what a full pallet quantity would contain by reference to [[Material UOMs]] |
+| 5 | Expiry Date is calculated by adding the Shelf Life settings found in the [[Materials]] screen to the Date of Manufacture but you can override if necessary. |
 
