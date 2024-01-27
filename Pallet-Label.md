@@ -1,3 +1,3 @@
 <img width="792" alt="Pallet label2" src="https://github.com/C4J/Commander4j/assets/20553038/7c4ec5fc-ec8e-42fb-b033-ee6fc32de8d1">
 <br><br>
-The above screen is used to print Pallet Labels (labels which include a unique Serial Shipping Container Code - SSCC)
+The above screen is used to print Pallet Labels (labels which include a unique Serial Shipping Container Code - SSCC). The number sequence used is define in the [[System Keys]] screen.
