@@ -6,7 +6,7 @@ There are two methods to print a label depending on the type or printer/labeller
 
 <br><br>
 | Field | Description |
-| - | :- |
-| 1 | Process Order or Works Order Number can be typed in or picked using the lookup button |
-| 1 | Process Order or Works Order Number can be typed in or picked using the lookup button |
+| :-: | :- |
+| 1 | Process Order or Works Order Number can be typed in or picked using the lookup button. |
+| 2 | Process Order Status is shown in RED if the order is closed. |
 
