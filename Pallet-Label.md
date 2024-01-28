@@ -13,3 +13,4 @@ There are two methods to print a label depending on the type or printer/labeller
 | 4 | The screen determines what a full pallet quantity would contain by reference to [[Material UOMs]] |
 | 5 | Expiry Date is calculated by adding the Shelf Life settings found in the [[Materials]] screen to the Date of Manufacture but you can override if necessary. |
 | 6 | Preview is only applicable for "Standard" reports which are created for any printer. If you change the PALLET_LABEL module to use a Zebra ZPL compatible Label then you won't be able to preview the label on screen. |
+| 7 | Number of SSCC's is not necessarily the same as number of labels. Some reports will print labels in pairs so 1 SSCC = 2 labels which have the same SSCC. This is common place as placing a pallet label on 2 difference faces of a pallet makes it more likely that at least one will be visible at all times. |
