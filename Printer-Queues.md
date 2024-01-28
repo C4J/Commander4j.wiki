@@ -3,4 +3,4 @@ These reports use regular print queues - as you would for printing spreadsheets 
 
 ## Labels
 This is a special kind of report which sends raw ZPL (Zebra Printer Language) commands to a ZPL compatible printer. It is recommended that you use a printer driver from Seagull Scientific or a Generic Text Only printer queue for this kind of output.
-If you send a Label (ZPL) report to a regular printer queue then you will typically see all the ZPL commands which look like a list of numbers and letters.
+If you send a Label (ZPL) report to a regular printer queue then you will typically see all the ZPL commands which look like a list of numbers and letters. If you are interested in the ZPL language - maybe so you can create you own labels then have a look at the [Labelary](https://labelary.com/viewer.html) website.
