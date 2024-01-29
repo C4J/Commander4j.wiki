@@ -4,9 +4,12 @@ The modules database is populated automatically when you install or update the a
 <br><br>
 Modules are categorised as follows
 
-## Forms
-## Functions
-## Menus
-## Reports
-## Executables
-## User Report
+| Type | Description |
+| - | :- |
+| Forms | Screens within the Desktop Application or page on the Web page of mobile device |
+| Functions | Used to enable permissions such as Add, Edit, Delete within Forms |
+| Menus | Defines a Menu which can have Forms or Reports Assigned to it. |
+| Reports | Can be a regular report which you can view on screen or a Label which is for barcode labels. |
+| Executables | Link to External program |
+| User Report | Used to allow customisation on the reporting and labelling system |
+
