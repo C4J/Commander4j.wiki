@@ -2,4 +2,5 @@
 <br><br>
 <img width="770" alt="Groups_Users" src="https://github.com/C4J/Commander4j/assets/20553038/95ff8f85-0fc1-437c-8f1c-dc4c20bbbc5a">
 <br><br>
-<img width="770" alt="Groups_Users" src="https://github.com/C4J/Commander4j/assets/20553038/dd4701a8-1914-4a44-a68d-53175925d350">
+
+<img width="1068" alt="User_Permissions" src="https://github.com/C4J/Commander4j/assets/20553038/3d5f800d-2d9b-4dd2-bec7-19c4b673561d">
