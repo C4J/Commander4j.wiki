@@ -22,10 +22,10 @@ Base data needs to be entered into the system before the application will be abl
 
 * [[Despatch]]
 * [[Edit Pallet]]
-* [[Isolate]]
 * [[Production Confirmation]]
 * [[Production Declaration]] (Pallet Label Printing)
 * [[Quality Control]]
+* [[Isolate]]
 	
 ## Pallet Enquiries
 * [[Pallet Admin]]
