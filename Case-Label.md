@@ -1,8 +1,6 @@
-
 <img width="784" alt="Case_Label" src="https://github.com/C4J/Commander4j/assets/20553038/cb66ebd9-6773-430c-9268-30a8c0216a4b">
-
 <br><br>
-The above screen is used to print Pallet Labels (labels which include a unique Serial Shipping Container Code - SSCC). The number sequence used is define in the [[System Keys]] screen.
+The above screen is used to print Case Labels.
 <br><br>
 There are two methods to print a label depending on the type or printer/labeller that you want to use and this is described in the [[Pallet Label Printing]] page.
 <br><br>
@@ -15,7 +13,7 @@ There are two methods to print a label depending on the type or printer/labeller
 | 4 | The screen determines what a full pallet quantity would contain by reference to [[Material UOMs]] |
 | 5 | Expiry Date is calculated by adding the Shelf Life settings found in the [[Materials]] screen to the Date of Manufacture but you can override if necessary. |
 | 6 | Preview is only applicable for "Standard" reports which are created for any printer. If you change the PALLET_LABEL module to use a Zebra ZPL compatible Label then you won't be able to preview the label on screen. |
-| 7 | Number of SSCC's is not necessarily the same as number of labels. Some reports will print labels in pairs so 1 SSCC = 2 labels which have the same SSCC. This is common place as placing a pallet label on 2 difference faces of a pallet makes it more likely that at least one will be visible at all times. |
+| 7 | Number of labels.|
 | 8 | The Label button is used to generate a label and sent it do the printer from the desktop client and is subtly different to the Assign to Labeller button (10) which is used to drive external labelling applications such as the [AutoLab](https://github.com/C4J/Commander4j-AutoLab/releases) application. |
 | 9 | This is the name of the print queue that you want the label to be sent to when using the Label button (8). It is important to understand the difference between the type types of label printing mechanisms and the print queue requirements. See [[Printer Queues]] |
 | 10 | See [[Process Order Assign to Labeller]] |
