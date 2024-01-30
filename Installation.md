@@ -62,8 +62,7 @@ The 1st step is to install and/or identify the database software that you plan t
 ### Configure Tomcat / Web Application
  Installing the web element of Commander4j is very simple and requires you to copy 2 files from the Commander4j install directory into the Tomcat directory as follows.
  Stop the Apache Tomcat service if it is running.
- If you are upgrading from a previous version of Commander delete the following directory. "F:\Apps\Apache\Tomcat\WebApps\'''b6web'''" 
- Copy the file  'b4web.war which will be found in the Commander4j directory into  WebApps subdirectory of the Tomcat installation directory.<br >
+ Copy the file  b6web.war which will be found in the Commander4j directory into  WebApps subdirectory of the Tomcat installation directory.<br >
  Start the Apache Tomcat Service. 
  You should then notice that the b6web directory has been created under WebApps.
  Now update the list of hosts that the web application can connect to by :-
