@@ -1,1 +1,1 @@
-## Isolate (Quarantine Pallet)
+## [[Isolate]] (Quarantine Pallet)
