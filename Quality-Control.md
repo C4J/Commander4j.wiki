@@ -1,0 +1,1 @@
+## Isolate (Quarantine Pallet)
