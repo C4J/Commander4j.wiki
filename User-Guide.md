@@ -18,11 +18,6 @@ Base data needs to be entered into the system before the application will be abl
 * [[Quality Control Reasons]]
 * [[Units of Measure]]
 
-## Label Printing
-
-* [[Pallet Label Printing]]
-* [[Case Label Printing]]
-
 ## Transactions
 
 * [[Despatch]]
