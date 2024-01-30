@@ -11,6 +11,9 @@ If you want a barcode which can be sent to any printer then you can amend the mo
 <br><br>
 <img width="1228" alt="Process_Order_Barcode3" src="https://github.com/C4J/Commander4j/assets/20553038/b9249966-fe16-42e3-acd2-81efe4ed00c9">
 <br><br>
+You will then be able to get output like the example shown below.
+<br><br>
+<img width="1010" alt="Process_Order_Barcode4" src="https://github.com/C4J/Commander4j/assets/20553038/e861ec2e-f64f-4b8a-8ecb-8236a7bf2dbe">
 
 
 
