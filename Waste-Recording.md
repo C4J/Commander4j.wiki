@@ -70,6 +70,12 @@ If the operator needs to provide a reason for the waste being generated then thi
 
 <img width="497" alt="Waste_reason_barcode" src="https://github.com/C4J/Commander4j/assets/20553038/2c7be2d6-d1b5-43a8-824e-b07bf539dfcc">
 
+# Reporting Groups
+
+<img width="911" alt="Waste_location_12" src="https://github.com/C4J/Commander4j/assets/20553038/c3d0a7be-bf32-461c-b6b2-4d8ef8d302cd">
+
+![Waste_location_13](https://github.com/C4J/Commander4j/assets/20553038/6529f76d-ef72-44b7-9835-2a8d7c052ea9)
+
 
 
 
