@@ -1,5 +1,20 @@
 * [Example Factory](#example-factory)
 * [Physical Location IDs](#physical-location-ids)
+* [Location Barcode](#location_barcode)
+* [Logical Reporting IDs](#logical_reporting_ids)
+* [Link Reporting ID to Physical Location ID](#link_reporting_id_to_physical_location_id)
+* [Waste Types](#waste_types)
+* [Waste Reasons](#waste_reasons)
+* [Reason Barcode](#reason_barcode)
+* [Reporting Groups](#reporting_groups)
+* [Waste Materials](#waste_materials)
+* [Material Barcode](#material_barcode)
+* [Process Order Barcode](#process_order_barcode)
+* [Waste Transactions](#waste_transactions)
+* [Wireless Mobile Computer Screens](#wireless_mobile_computer_screens)
+* [Log Admin & Enquiries](#log_admin_enquiries)
+* [Log Report](#log_report)
+* [Reporting](#reporting)
 
 The Waste Module is designed to allow you to record where waste is being generated in a manufacturing environment and then report on it so that you can easily determine which areas might benefit from improvement.
 
