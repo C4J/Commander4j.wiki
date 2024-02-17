@@ -46,4 +46,13 @@ This screen allows you to associate a logical Reporting ID with one or more phys
 
 ![Waste_location_6](https://github.com/C4J/Commander4j/assets/20553038/d3741e1d-4b7f-425e-8149-bced36155304)
 
+# Waste Types
+
+When we looked that the properties of a Waste Location we could see that the location could be identified as being suitable for certain types of waste only. The screens used for recording waste will validate that the material code used by the operator is consistent with the material types permitted at that location.
+
+<img width="929" alt="Waste_location_7" src="https://github.com/C4J/Commander4j/assets/20553038/2a7f0ca8-efc1-4613-8a31-9330e35dd1c6">
+
+
+
+
 
