@@ -60,6 +60,8 @@ The Waste Type record include certain attributes which can indicate if the waste
 
 When we looked at the properties for a location, one of the options which could be selected was a checkbox to indicate that the operator needs to specify the reason for the waste being logged. The following screen allows you to specify any number of reason codes
 
+<img width="908" alt="Waste_location_10" src="https://github.com/C4J/Commander4j/assets/20553038/e3ead68a-7bf1-4f36-be8b-8968cb378ff1">
+
 
 
 
