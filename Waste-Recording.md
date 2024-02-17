@@ -102,6 +102,12 @@ If the operator needs to provide a reason for the waste being generated then thi
 
 <img width="247" alt="Waste_location_scan2" src="https://github.com/C4J/Commander4j/assets/20553038/b0f854d9-d3be-4183-a172-83125917bb83">
 
+# Log Admin & Enquiries
+
+![Waste_location_17](https://github.com/C4J/Commander4j/assets/20553038/a41c705b-cd82-4f2e-a3b7-48f0acab90f0)
+
+![Waste_location_17a](https://github.com/C4J/Commander4j/assets/20553038/14f8644d-3bad-45b2-8e5b-7f15dbf8fefa)
+
 
 
 
