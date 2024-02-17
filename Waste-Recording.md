@@ -4,7 +4,9 @@ This module is part of Commander4j version 8.02 or newer and some example data h
 
 # Example Factory
 In order to understand the demo data, you should review the diagram below. This diagram represents a totally fictitious factory so don't worry if it does not make any kind of sense from a manufacturing perspective.
-![Waste_virtual_factory](https://github.com/C4J/Commander4j/assets/20553038/61eb54ea-a0ca-4f1a-87a7-63883523a01d)
+
+![Waste_virtual_factory](https://github.com/C4J/Commander4j/assets/20553038/647285da-f5a7-45b8-ba9b-5405863117f7)
+
 
 # Physical Location IDs
 The first thing you should notice is that some physical waste recording points have been marked in red and yellow. These physical locations have been defined within the database and will subsequently be linked/grouped to logical reporting id's.
