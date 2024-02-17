@@ -97,6 +97,7 @@ If the operator needs to provide a reason for the waste being generated then thi
 # Wireless Mobile Computer Screens
 
 <img width="241" alt="Waste_location_scan1" src="https://github.com/C4J/Commander4j/assets/20553038/841c62d9-4872-488c-830b-ae06b3d910a7">
+<br>
 
 <img width="247" alt="Waste_location_scan2" src="https://github.com/C4J/Commander4j/assets/20553038/b0f854d9-d3be-4183-a172-83125917bb83">
 
