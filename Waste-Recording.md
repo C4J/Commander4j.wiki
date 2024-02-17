@@ -108,6 +108,12 @@ If the operator needs to provide a reason for the waste being generated then thi
 
 ![Waste_location_17a](https://github.com/C4J/Commander4j/assets/20553038/14f8644d-3bad-45b2-8e5b-7f15dbf8fefa)
 
+# Log Report
+
+![Waste_location_21](https://github.com/C4J/Commander4j/assets/20553038/b3dd29c7-dbd9-4fba-a665-3c3bdd2fe7ba)
+
+
+
 
 
 
