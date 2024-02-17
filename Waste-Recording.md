@@ -40,3 +40,10 @@ This screen allows you to associate a physical Location ID with one or more logi
 
 ![Waste_location_5](https://github.com/C4J/Commander4j/assets/20553038/9710613d-2ddd-4398-99e0-98747c7c766f)
 
+# Link Reporting ID to Physical Location ID
+
+This screen allows you to associate a logical Reporting ID with one or more physical Location ID's. This is the easiest method to check that any particular reporting ID has all the associated locations included.
+
+![Waste_location_6](https://github.com/C4J/Commander4j/assets/20553038/d3741e1d-4b7f-425e-8149-bced36155304)
+
+
