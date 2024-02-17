@@ -31,8 +31,5 @@ After the physical locations have been defined you should then create the logica
 
 The Reporting ID's can also be collated into Reporting Groups. You may decide that you want to generate a report on ZONE_2 which includes production lines LINE_1, LINE_2, LINE3, and LINE_4. Reporting Groups are defined in another screen shown later.
 
-![2000px-Waste_location_4](https://github.com/C4J/Commander4j/assets/20553038/0912c8d7-1d44-4077-adbd-5ee178487661)
-
-
-
+<img width="1970" alt="Waste_location_4" src="https://github.com/C4J/Commander4j/assets/20553038/28d09ce4-4d14-4f30-a563-6c753e55375f">
 
