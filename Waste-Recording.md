@@ -116,6 +116,15 @@ If the operator needs to provide a reason for the waste being generated then thi
 
 ![Waste_location_18](https://github.com/C4J/Commander4j/assets/20553038/d094f17e-f423-40f2-8d93-c163e57b5332)
 
+Summary 1 - By Group
+![Waste_location_19](https://github.com/C4J/Commander4j/assets/20553038/5686b458-0d63-4d91-886a-c98fcbd0c65c)
+
+Summary 2 - By Material
+![Waste_location_20](https://github.com/C4J/Commander4j/assets/20553038/e29a8060-5e9c-4290-a2ed-35e49d4e9c45)
+
+Summary 3 - By Reason
+![Waste_location_22](https://github.com/C4J/Commander4j/assets/20553038/350259c7-b822-4ea3-b777-bdaf3e0bacf0)
+
 
 
 
