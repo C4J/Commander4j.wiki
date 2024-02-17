@@ -76,6 +76,11 @@ If the operator needs to provide a reason for the waste being generated then thi
 
 ![Waste_location_13](https://github.com/C4J/Commander4j/assets/20553038/6529f76d-ef72-44b7-9835-2a8d7c052ea9)
 
+# Waste Materials
+
+<img width="905" alt="Waste_location_14" src="https://github.com/C4J/Commander4j/assets/20553038/8c5b10ad-a8e8-4433-8fb4-c8953f020c02">
+
+![Waste_location_15](https://github.com/C4J/Commander4j/assets/20553038/937a0183-3957-4a01-b930-21a9009124ec)
 
 
 
