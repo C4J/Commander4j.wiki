@@ -12,7 +12,7 @@
 * [Process Order Barcode](#process-order-barcode)
 * [Waste Transactions](#waste-transactions)
 * [Wireless Mobile Computer Screens](#wireless-mobile-computer-screens)
-* [Log Admin & Enquiries](#log-admin-&-enquiries)
+* [Log Admin & Enquiries](#log-admin-and-enquiries)
 * [Log Report](#log-report)
 * [Reporting](#reporting)
 
@@ -120,7 +120,7 @@ If the operator needs to provide a reason for the waste being generated then thi
 
 <img width="247" alt="Waste_location_scan2" src="https://github.com/C4J/Commander4j/assets/20553038/b0f854d9-d3be-4183-a172-83125917bb83">
 
-# Log Admin & Enquiries
+# Log Admin and Enquiries
 
 ![Waste_location_17](https://github.com/C4J/Commander4j/assets/20553038/a41c705b-cd82-4f2e-a3b7-48f0acab90f0)
 
