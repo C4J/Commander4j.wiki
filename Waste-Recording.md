@@ -50,8 +50,7 @@ This screen allows you to associate a logical Reporting ID with one or more phys
 
 When we looked that the properties of a Waste Location we could see that the location could be identified as being suitable for certain types of waste only. The screens used for recording waste will validate that the material code used by the operator is consistent with the material types permitted at that location.
 
-<img width="929" alt="Waste_location_7" src="https://github.com/C4J/Commander4j/assets/20553038/2a7f0ca8-efc1-4613-8a31-9330e35dd1c6">
-
+<img width="909" alt="Waste_location_7" src="https://github.com/C4J/Commander4j/assets/20553038/3d2354b4-9c13-4ab7-8425-ab7e3bdb01a5">
 
 
 
