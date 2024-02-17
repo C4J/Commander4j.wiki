@@ -13,7 +13,7 @@ The first thing you should notice is that some physical waste recording points h
 
 These physical locations are recorded in the Waste Locations screen which you can see below. When creating a new location in the database you will find that certain special characters that cannot be represented in a barcode will be automatically replaced with underscores. You can edit an existing entry by double-clicking on a row, or selecting a row and clicking on the edit button.
 
-![Waste_location_1](https://github.com/C4J/Commander4j/assets/20553038/debac6c7-8faa-4f40-b793-30b94216406f)
+<img width="942" alt="Waste_location_1" src="https://github.com/C4J/Commander4j/assets/20553038/ced64ee4-b12b-4670-aa15-8cbe1181cbb0">
 
 When you define a location you can specify which types of waste can be recorded in this location. You may, for example, have a location (bin) which is for putting only recyclable cardboard in. You can also indicate if the operator needs to record the current Process Order and/or the Reason of why waste has been generated. The permitted types shown on this screen can be defined within the application.
 
