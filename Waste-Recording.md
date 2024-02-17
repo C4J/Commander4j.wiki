@@ -12,7 +12,7 @@
 * [Process Order Barcode](#process-order-barcode)
 * [Waste Transactions](#waste-transactions)
 * [Wireless Mobile Computer Screens](#wireless-mobile-computer-screens)
-* [Log Admin & Enquiries](#log-admin---enquiries)
+* [Log Admin & Enquiries](#log-admin-&-enquiries)
 * [Log Report](#log-report)
 * [Reporting](#reporting)
 
