@@ -62,8 +62,16 @@ When we looked at the properties for a location, one of the options which could 
 
 <img width="908" alt="Waste_location_10" src="https://github.com/C4J/Commander4j/assets/20553038/e3ead68a-7bf1-4f36-be8b-8968cb378ff1">
 
-
 ![Waste_location_11](https://github.com/C4J/Commander4j/assets/20553038/992822c9-f7e8-42fa-b148-3a1344501075)
+
+# Reason Barcode
+
+If the operator needs to provide a reason for the waste being generated then this can also be scanned to save time. Below is an example barcode report from the reason screen.
+
+<img width="497" alt="Waste_reason_barcode" src="https://github.com/C4J/Commander4j/assets/20553038/2c7be2d6-d1b5-43a8-824e-b07bf539dfcc">
+
+
+
 
 
 
