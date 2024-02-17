@@ -17,7 +17,7 @@ These physical locations are recorded in the Waste Locations screen which you ca
 
 When you define a location you can specify which types of waste can be recorded in this location. You may, for example, have a location (bin) which is for putting only recyclable cardboard in. You can also indicate if the operator needs to record the current Process Order and/or the Reason of why waste has been generated. The permitted types shown on this screen can be defined within the application.
 
-![2000px-Waste_location_2](https://github.com/C4J/Commander4j/assets/20553038/24b1609b-753a-4ed0-a9ce-b80e81e8863c)
+![Waste_location_2](https://github.com/C4J/Commander4j/assets/20553038/b5353365-09e5-4d31-b576-8f6a6353a801)
 
 # Location Barcode
 
