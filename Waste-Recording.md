@@ -54,11 +54,13 @@ When we looked that the properties of a Waste Location we could see that the loc
 
 The Waste Type record include certain attributes which can indicate if the waste can be recycled, if it is hazardous and if PPE is required.
 
+![Waste_location_8](https://github.com/C4J/Commander4j/assets/20553038/79faba43-64a2-42d3-abb4-a7fc8eb18dbb)
+
 # Waste Reasons
 
 When we looked at the properties for a location, one of the options which could be selected was a checkbox to indicate that the operator needs to specify the reason for the waste being logged. The following screen allows you to specify any number of reason codes
 
-![Waste_location_8](https://github.com/C4J/Commander4j/assets/20553038/79faba43-64a2-42d3-abb4-a7fc8eb18dbb)
+
 
 
 
