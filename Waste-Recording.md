@@ -86,6 +86,14 @@ If the operator needs to provide a reason for the waste being generated then thi
 
 ![Waste_material_barcode](https://github.com/C4J/Commander4j/assets/20553038/be5b2abe-d053-4a1a-8497-5b77fc595022)
 
+# Process Order Barcode
+
+![Waste_process_order_barcode](https://github.com/C4J/Commander4j/assets/20553038/50d2cea1-0a97-4c2f-abf5-71ad5e56ae5a)
+
+# Waste Transactions
+
+<img width="922" alt="Waste_location_16" src="https://github.com/C4J/Commander4j/assets/20553038/06c1dd99-7e02-4cf8-baa1-584c635df1e5">
+
 
 
 
