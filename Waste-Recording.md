@@ -35,3 +35,8 @@ The Reporting ID's can also be collated into Reporting Groups. You may decide th
 
 <img width="1970" alt="Waste_location_4" src="https://github.com/C4J/Commander4j/assets/20553038/28d09ce4-4d14-4f30-a563-6c753e55375f">
 
+# Link Physical Location ID to Reporting ID
+This screen allows you to associate a physical Location ID with one or more logical Reporting ID's. You should note that any physical location will probably want to be included in more that one reporting ID. In the screen below you can see that physical location B003 will be included in reports for PREP_3, ZONE_1 and of course the top level FACTORY.
+
+![Waste_location_5](https://github.com/C4J/Commander4j/assets/20553038/9710613d-2ddd-4398-99e0-98747c7c766f)
+
