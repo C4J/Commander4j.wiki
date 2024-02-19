@@ -6,4 +6,7 @@ In the screen below you can see there are a number of fields which have been out
 
 <img width="793" alt="Production Declaration2" src="https://github.com/C4J/Commander4j/assets/20553038/a88259f4-523a-4882-8aa6-6b6c72da3b3d">
 <br><br>
+
+The options marked with green relate to the printing process. You can choose to automatically confirm a pallet as being made when the label is printed OR you can leave that unchecked in which case you can confirm the pallet manually either using the desktop application or a mobile barcode scanning terminal. See [[Production Confirmation]]
+
 <img width="800" alt="Pallet label1" src="https://github.com/C4J/Commander4j/assets/20553038/8a5168f6-76ef-4ddf-b151-530d681ab618">
