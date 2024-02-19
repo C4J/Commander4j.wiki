@@ -1,4 +1,4 @@
-This is a dual purpose screen. You can use it to directly print a barcode label from the client application or you can use it to assign a process order to a production line so that an automatic labeller can perform the labelling task.
+This screen is used for [[Pallet Label]] printing and can be used in two ways. You can use it to directly print a barcode label from the client application or you can use it to assign a process order to a production line so that an automatic labeller can perform the labelling task.
 
 <img width="793" alt="Production Declaration1" src="https://github.com/C4J/Commander4j/assets/20553038/49e691ff-d02b-43a8-a59e-aeaf5a9de27e">
 <br><br>
