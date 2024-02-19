@@ -4,3 +4,6 @@ Click on the [[Utilities]] link for a list of associated utilities which may pro
 
 
 <img width="986" alt="Interface_Admin" src="https://github.com/C4J/Commander4j/assets/20553038/dc8471fa-0b76-4e9d-bd53-ab4175b93482">
+
+<img width="999" alt="Interface_Log" src="https://github.com/C4J/Commander4j/assets/20553038/ccc2e218-5733-478a-b9ee-a1aa2a1031fa">
+
