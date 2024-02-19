@@ -3,7 +3,6 @@
 
 
 * [[Overview]]
-* [[Getting Started]]
 * [[User Guide]]
 * [[Useful Information]]
 * [[Components]]
