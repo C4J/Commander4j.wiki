@@ -5,7 +5,6 @@
 * [[Overview]]
 * [[User Guide]]
 * [[Useful Information]]
-* [[Components]]
 * [[Utilities]]
 
 
