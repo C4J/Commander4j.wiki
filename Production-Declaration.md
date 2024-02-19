@@ -10,3 +10,5 @@ In the screen below you can see there are a number of fields which have been out
 The options marked with green relate to the printing process. You can choose to automatically confirm a pallet as being made when the label is printed OR you can leave that unchecked in which case you can confirm the pallet manually either using the desktop application or a mobile barcode scanning terminal. See [[Production Confirmation]]
 
 <img width="800" alt="Pallet label1" src="https://github.com/C4J/Commander4j/assets/20553038/8a5168f6-76ef-4ddf-b151-530d681ab618">
+<br><br>
+You should note that the method by which a label is printed can be modified. You have a **Standard** report which is visible on screen and can be sent to any printer queue or you can have **Label** report which is intended for specific barcode printers and cannot be previewed on screen. See [[Customising]] for more information.
