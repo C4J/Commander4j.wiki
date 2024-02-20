@@ -9,4 +9,4 @@ Commander4j has number of roles.<br>
 * Generation of despatching documentation
 
 
-![Commander4j_Functional_Overview](https://github.com/C4J/Commander4j/assets/20553038/6a2d8b62-e536-4186-b3db-429b1df98200)
+<img width="1276" alt="Overview" src="https://github.com/C4J/Commander4j/assets/20553038/99d6352e-f5a0-4123-993f-c798a8f435f9">
