@@ -12,5 +12,6 @@ Commander4j has number of roles.<br>
 * Pallet History
 * Mobile Device Scanning
 
-<img width="1276" alt="Overview2" src="https://github.com/C4J/Commander4j/assets/20553038/d96c6215-7ce2-4d93-9a52-7d99df9d0288">
+<img width="1279" alt="Overview2" src="https://github.com/C4J/Commander4j/assets/20553038/48d7b9a3-1437-497c-aa07-04adb250cf7a">
+
 
