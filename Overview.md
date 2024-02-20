@@ -1,5 +1,3 @@
-* [[Usage Scenarios]]
-
 Commander4j has number of roles.<br>
 
 * Print Barcode Labels, Tray Labels, Finished Goods Pallet Labels (EAN 128)
@@ -13,5 +11,8 @@ Commander4j has number of roles.<br>
 * Mobile Device Scanning
 
 <img width="1279" alt="Overview2" src="https://github.com/C4J/Commander4j/assets/20553038/48d7b9a3-1437-497c-aa07-04adb250cf7a">
+
+<br>
+* [[Usage Scenarios]]
 
 
