@@ -9,5 +9,7 @@ This screen shows you the current status of each SSCC and you can search for pal
 
 If you want to view or edit a SSCC you can highlight the required row and either click on the function buttons or right click and select the required option from the pop-up menu.
 <br><br>
+Typically you would not use the Edit function to amend a SSCC directly as there are dedicated transactions for most common actions.
+Whenever a change is made to a SSCC the "before" and "after" record data is written to the [[Pallet History]] table.
 
 <img width="999" alt="Pallet Admin2" src="https://github.com/C4J/Commander4j/assets/20553038/930a9b10-2364-4e7d-9e04-a17db7a3b451">
