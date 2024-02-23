@@ -13,3 +13,9 @@ Typically you would not use the Edit function to amend a SSCC directly as there 
 Whenever a change is made to a SSCC the "before" and "after" record data is written to the [[Pallet History]] table.
 
 <img width="999" alt="Pallet Admin2" src="https://github.com/C4J/Commander4j/assets/20553038/930a9b10-2364-4e7d-9e04-a17db7a3b451">
+
+<img width="1110" alt="Edit_Pallet" src="https://github.com/C4J/Commander4j/assets/20553038/c519f7f1-ceb2-4338-b348-72eabb3f651b">
+<br><br>
+
+<img width="1009" alt="Pallet_Edit_History" src="https://github.com/C4J/Commander4j/assets/20553038/2b8948e8-d8ce-493f-b67e-c400150cf3cd">
+
