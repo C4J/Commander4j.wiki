@@ -23,6 +23,7 @@ Base data needs to be entered into the system before the application will be abl
 * [[Production Declaration]] (Pallet Label Printing)
 * [[Quality Control]]
 * [[Waste Recording]]
+* [[Weight Checks Module]]
 	
 ## Pallet Enquiries
 * [[Pallet Admin]]
@@ -35,7 +36,6 @@ Base data needs to be entered into the system before the application will be abl
 * [[Quality Control Sample]]
 
 ## Weight Checks
-* [[Weight Checks Module]]
 
 ## Waste Reporting
 * [[Waste Module]]
