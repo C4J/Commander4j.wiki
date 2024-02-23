@@ -10,7 +10,6 @@ Base data needs to be entered into the system before the application will be abl
 * [[Process Orders]]
 * [[Locations]]
 * [[Customers]]
-* [[Material Batches]]
 * [[Material Locations]]
 * [[Material Types]]
 * [[Material UOMs]]
@@ -19,9 +18,10 @@ Base data needs to be entered into the system before the application will be abl
 
 ## Transactions
 
-* [[Despatch]]
+* [[Production Declaration]]
 * [[Production Confirmation]]
-* [[Production Declaration]] (Pallet Label Printing)
+* [[Despatch]]
+* [[Material Batches]]
 * [[Quality Control]]
 * [[Waste Recording]]
 * [[Weight Checks Module]]
