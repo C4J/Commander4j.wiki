@@ -37,10 +37,11 @@ Base data needs to be entered into the system before the application will be abl
 * [[Quality Control Sample]]
 	
 ## Security
-* [[Audit Reports]]
-* [[Groups]]
+
 * [[Users]]
+* [[Groups]]
 * [[Permissions]]
+* [[Audit Reports]]
 
 ## Configuration
 * [[System Keys]]
