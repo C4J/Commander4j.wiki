@@ -19,7 +19,6 @@ Base data needs to be entered into the system before the application will be abl
 ## Transactions
 
 * [[Despatch]]
-* [[Edit Pallet]]
 * [[Production Confirmation]]
 * [[Production Declaration]] (Pallet Label Printing)
 * [[Quality Control]]
