@@ -5,17 +5,17 @@
 Base data needs to be entered into the system before the application will be able to be used fully.
 <br>
 
-* [[Customers]]
+* [[Materials]]
+* [[Units of Measure]]
+* [[Process Orders]]
 * [[Locations]]
+* [[Customers]]
 * [[Material Batches]]
 * [[Material Locations]]
 * [[Material Types]]
 * [[Material UOMs]]
-* [[Materials]]
-* [[Process Orders]]
 * [[Quality Control Decisions]]
 * [[Quality Control Reasons]]
-* [[Units of Measure]]
 
 ## Transactions
 
