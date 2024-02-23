@@ -3,6 +3,6 @@
 In addition to performing the role of recording the history of a SSCC, the database also uses the Transaction Ref in the first column to drive the interfaces.
 <br>
 If you look at the transactions above for example you will see one of the rows is described as a PROD DEC CONFIRM and in the "Ref" column you will see a transaction number - 13 in this example. If we assume that the interfaces have been configured and running then when the pallet was confirmed the system would have passed this transaction number to the interface module. All the information required in the output message can be derived by the interfaces looking at this entry in Pallet History.
-
+<br>
 See [[Interface Admin]]
 
