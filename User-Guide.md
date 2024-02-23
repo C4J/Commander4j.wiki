@@ -34,8 +34,6 @@ Base data needs to be entered into the system before the application will be abl
 * [[Pallet Label]]
 * [[Process Order Barcode]]
 * [[Quality Control Sample]]
-
-## Reports
 	
 ## Security
 * [[Audit Reports]]
