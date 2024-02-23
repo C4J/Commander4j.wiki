@@ -35,11 +35,6 @@ Base data needs to be entered into the system before the application will be abl
 * [[Process Order Barcode]]
 * [[Quality Control Sample]]
 
-## Weight Checks
-
-## Waste Reporting
-* [[Waste Module]]
-
 ## Reports
 	
 ## Security
