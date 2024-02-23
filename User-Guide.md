@@ -2,7 +2,8 @@
 * [[Getting Started]]
 	
 ## Base Data
-Base data needs to be entered into the system before the application will be able to be used fully. The screens listed below have been listed in the logical order they should be used.<br>
+Base data needs to be entered into the system before the application will be able to be used fully.
+<br>
 
 * [[Customers]]
 * [[Locations]]
