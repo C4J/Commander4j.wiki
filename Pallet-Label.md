@@ -21,3 +21,6 @@ There are two methods to print a label depending on the type or printer/labeller
 | 10 | See [[Process Order Assign to Labeller]] |
 | 11 | The [[Confirmed Status]] checkbox is important as it triggers the generation of an outbound Production Declaration message. You have 2 options here. If you want to print all your labels in advance you can leave the confirmed checkbox unselected - you can then confirm each pallet using the Production Confirmation transaction on the desktop or scanner. If you want you can confirm as you print. The deciding factory comes back to traceability. If you want the date of manufacture to be accurate you should not confirm the pallet label when it is printed but do it when the pallet is actually ready to have the label applied. |
 | 12 | The structure - content of the [[Batch Number]] gets its default format from the [[System Keys]] screen. However you can override it on the [[Customers]] screen. This allows the content of the label to be different depending on which customer id is assigned to the [[Process Orders]] |
+
+<br>
+<img width="799" alt="Pallet_Label_Preview2" src="https://github.com/C4J/Commander4j/assets/20553038/c3b9de96-8e09-4946-9288-bdad9ce7ffe0">
