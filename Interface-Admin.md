@@ -1,3 +1,7 @@
+The interfacing functionality is very flexible and comes in 2 main parts. The core Commander4j application and its own standard xml interface messages which you can use. However it's likely that you would probably be exporting data from another system in whatever format that provides. To help bridge the gap between two incompatible systems you should consider using a middleware application. Commander4j as a separate free open source middleware module which has a number of sample message transformations included within it. You could for example read a CSV file from your ERP solution and use middleware to convert it into an XML message for Commander4j. Likewise you could take an output message from Commander4j and convert it into a flat ascii file for your ERP system.
+
+Click on the [Utilities](https://github.com/C4J/Commander4j/wiki/Utilities) link for a list of associated utilities which may prove useful.
+
 The Interface Admin screen allows you to setup both inbound and outbound messages within Commander4j. An example of a message which might be going into C4J from an external system (inbound) would be Material Master and/or Process Order.
 
 An example of a output (outbound) message would be a Production Declaration - a message to an external system to tell it that a pallet has been made.
