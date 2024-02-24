@@ -18,3 +18,5 @@ There are two methods to print a label depending on the type or printer/labeller
 | 9 | This is the name of the print queue that you want the label to be sent to when using the Label button (8). It is important to understand the difference between the type types of label printing mechanisms and the print queue requirements. See [[Printer Queues]] |
 | 10 | See [[Process Order Assign to Labeller]] |
 | 11 | The structure - content of the [[Batch Number]] gets its default format from the [[System Keys]] screen. However you can override it on the [[Customers]] screen. This allows the content of the label to be different depending on which customer id is assigned to the [[Process Orders]] |
+<br><br>
+<img width="862" alt="Case_Label_Preview" src="https://github.com/C4J/Commander4j/assets/20553038/75c64b9d-ab18-47b7-81d9-34241d4a0552">
