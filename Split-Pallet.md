@@ -3,3 +3,8 @@
 <br><br>
 
 <img width="677" alt="Split_Pallet2" src="https://github.com/C4J/Commander4j/assets/20553038/488df3a8-a716-455d-afdb-a4653ea2bde0">
+
+<br><br>
+
+
+<img width="1009" alt="Split_Pallet3" src="https://github.com/C4J/Commander4j/assets/20553038/58c5aa6d-01bb-4811-bb9c-f440d936337a">
