@@ -6,6 +6,7 @@ The Interface Admin screen allows you to setup both inbound and outbound message
 
 An example of a output (outbound) message would be a Production Declaration - a message to an external system to tell it that a pallet has been made.
 <br><br>
+**Example Production Declaration Message**
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <message>
