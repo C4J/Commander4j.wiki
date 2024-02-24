@@ -6,6 +6,30 @@ The Interface Admin screen allows you to setup both inbound and outbound message
 
 An example of a output (outbound) message would be a Production Declaration - a message to an external system to tell it that a pallet has been made.
 
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<message>
+    <hostRef>VALIVE</hostRef>
+    <messageRef>384133180125000029 2024-01-25T10:29:05</messageRef>
+    <interfaceType>Production Declaration</interfaceType>
+    <messageInformation>SSCC=384133180125000029</messageInformation>
+    <interfaceDirection>Input</interfaceDirection>
+    <messageDate>2024-01-25T10:29:07</messageDate>
+    <messageData>
+        <productionDeclaration>
+            <SSCC>384133180125000029</SSCC>
+            <productionQuantity>0039</productionQuantity>
+            <productionUOM>UNI</productionUOM>
+            <expiryDate>2025-07-27T00:00:00</expiryDate>
+            <productionDate>2024-01-25T10:29:05</productionDate>
+            <batch>4025094774</batch>
+            <processOrder>094774</processOrder>
+            <confirmed>Y</confirmed>
+        </productionDeclaration>
+    </messageData>
+</message>
+```
+
 The Interfacing menu options can be accessed using the menu shown below. However you should note that some messages will require additional settings in other screens. Continue reading for more information.
 
 <img width="340" alt="Interface_Admin0" src="https://github.com/C4J/Commander4j/assets/20553038/755021c4-64eb-42cc-a3d0-eabbc0111438">
