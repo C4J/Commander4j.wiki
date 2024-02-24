@@ -20,6 +20,7 @@ Base data needs to be entered into the system before the application will be abl
 
 * [[Production Declaration]]
 * [[Production Confirmation]]
+* [[Split Pallet]]
 * [[Despatch]]
 * [[Material Batches]]
 * [[Quality Control]]
