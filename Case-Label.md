@@ -3,7 +3,7 @@
 The above screen is used to print Case Labels.
 <br><br>
 There are two methods to print a label depending on the type or printer/labeller that you want to use and this is described in the [[Pallet Label Printing]] page.
-<br><br>
+<br><br><br>
 
 | Field | Description |
 | :-: | :- |
