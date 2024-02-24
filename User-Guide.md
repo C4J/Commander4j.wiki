@@ -56,7 +56,6 @@ Base data needs to be entered into the system before the application will be abl
 * [[Language & Translations]]
 	
 ## Interfaces
-* [[Interfaces Overview]]
 * [[Interface Admin]]
 * [[Message Formats]]
 
