@@ -15,6 +15,7 @@ Base data needs to be entered into the system before the application will be abl
 * [[Material UOMs]]
 * [[Quality Control Decisions]]
 * [[Quality Control Reasons]]
+* [[Required Resources]]
 
 ## Transactions
 
