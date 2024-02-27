@@ -1,6 +1,10 @@
 
-$\color{yellow}{\textsf{Pallet Label - Zebra - ZPL - 300dpi}}$
 
+In the code below you will find a mix of standard Zebra ZPL Printer Commands and Commander4j specific instruction, plus some comments.
+For information on the ZPL commands see the [[Useful Information]] page
+
+
+$\color{yellow}{\textsf{Pallet Label - Zebra - ZPL - 300dpi}}$
 ```
 DEFINE BARCODE BARCODE1   02<PADLEFT(<*EAN*>,14,0)>20<PADLEFT(<*VARIANT*>,2,0)>15<EXPIRYDATE(yy)><EXPIRYDATE(MM)><EXPIRYDATE(dd)>37<*QUANTITY^0000*>^10<*BATCH_NUMBER*>
 DEFINE BARCODE BARCODE2   00<*SSCC*>
