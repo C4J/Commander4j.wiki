@@ -8,3 +8,7 @@ You should note that there is an interface available within Commander4j to impor
 The screen below shows the fields which are available within the order.
 
 <img width="490" alt="Process order2" src="https://github.com/C4J/Commander4j/assets/20553038/74e6ed72-a327-4ee8-9cfc-a96419823f36">
+
+The customer ID can be populated with "SELF" if your making product for your own brand. However it's also possible that you maybe making product for another customer. By specifying a customer code here you can influence the way that the labels are printed. If you check the [[Customers]] module you will see there are options to override the Pallet and Case Labels and choose an alternative batch format.
+
+
