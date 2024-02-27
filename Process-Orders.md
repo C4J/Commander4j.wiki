@@ -1,3 +1,5 @@
+A Process Order is also sometimes known as a Works Order depending on the system. The purpose of such an order is simply an instruction to make something. Typically an order will contain the material code of the output product/material, the unit of measure used to record the production and a quantity of units required.
+
 <img width="800" alt="Process order1" src="https://github.com/C4J/Commander4j/assets/20553038/588bdd73-1db2-45e7-a260-9ab71e339c32">
 <br><br>
 
