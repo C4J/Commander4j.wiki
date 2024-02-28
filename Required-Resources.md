@@ -11,6 +11,7 @@ The process order shown below indicates that it's to be manufactured on LINE 1.
 <br><br>
 <img width="1020" alt="Resource3" src="https://github.com/C4J/Commander4j/assets/20553038/70ce342c-ee14-43d2-9103-5cf7d692e56c">
 
+If we look at the Pallet Label (Production Declaration) screen shown below you will see that the default batch suffix has been derived from the Resource which is linked to the Process Order.
 
 <br><br>
 <img width="792" alt="Resource4" src="https://github.com/C4J/Commander4j/assets/20553038/9822f191-d0a1-42ca-a2ff-577fdfbb9c6f">
