@@ -1,3 +1,5 @@
+A Resource within Commander4j represents a part of your manufacturing system such as a production line. This is useful not only for filtering the Process Orders but also to add some degree of customisation to the label printing process.
+
 <img width="234" alt="Resource1" src="https://github.com/C4J/Commander4j/assets/20553038/c620e4bf-6fe5-4ca2-90ef-291729faeac3">
 <br><br>
 <img width="597" alt="Resource2" src="https://github.com/C4J/Commander4j/assets/20553038/c4170682-002e-4710-885d-4c6c6d46d585">
