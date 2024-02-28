@@ -7,7 +7,7 @@ The screen below shows the Resource record. A resource can be referred to within
 <br><br>
 <img width="597" alt="Resource2" src="https://github.com/C4J/Commander4j/assets/20553038/c4170682-002e-4710-885d-4c6c6d46d585">
 
-The process order shown below indicates that it's to be manufactured on LINE 1.
+The process order shown below indicates that it's to be manufactured on LINE 1. In this example shown here we have indicated that the Batch Number suffix should be 01 for Line 1.
 <br><br>
 <img width="1020" alt="Resource3" src="https://github.com/C4J/Commander4j/assets/20553038/70ce342c-ee14-43d2-9103-5cf7d692e56c">
 
