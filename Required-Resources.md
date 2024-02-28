@@ -2,6 +2,8 @@ A Resource within Commander4j represents a part of your manufacturing system suc
 
 <img width="234" alt="Resource1" src="https://github.com/C4J/Commander4j/assets/20553038/c620e4bf-6fe5-4ca2-90ef-291729faeac3">
 <br><br>
+
+The screen below shows the Resource record. A resource can be referred to within the [[Process Order]].
 <img width="597" alt="Resource2" src="https://github.com/C4J/Commander4j/assets/20553038/c4170682-002e-4710-885d-4c6c6d46d585">
 
 
