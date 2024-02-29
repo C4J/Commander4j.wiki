@@ -5,13 +5,26 @@ This line is used to create a barcode variable. You may wonder why you cannot us
 
 So - the purpose of the DEFINE BARCODE directive it to let Commander4j look at the complete barcode string in advance and insert the appropriate commands to switch Code Sets before the data is sent to the barcode printer.
 
+```
 DEFINE BARCODE BARCODE2   00<*SSCC*>
+```
+
+```
 DEFINE BARCODE FNC1       >8
+```
 
+```
 DEFINE BARCODE CODEA      >9
+```
 
+```
 DEFINE BARCODE CODEB      >6
+```
 
+```
 DEFINE BARCODE CODEC      >;
+```
 
+```
 DEFINE BARCODE END        *END*
+```
