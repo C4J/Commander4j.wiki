@@ -1,7 +1,7 @@
 
 
 In the code below you will find a mix of standard Zebra ZPL Printer Commands and Commander4j specific instruction, plus some comments.
-For information on the ZPL commands see the [[Useful Information]] page
+For information on the ZPL commands see the [[Useful Information]] page. There is a list of commands which can be included in the [[Label Template Sytax]] document
 
 
 $\color{yellow}{\textsf{Pallet Label - Zebra - ZPL - 300dpi}}$
