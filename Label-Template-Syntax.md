@@ -1,4 +1,5 @@
-See [[Zebra ZPL Label]] for a label designed for a Zebra Pallet Label.
+See [[Zebra ZPL Label]] for a label designed for a Zebra Pallet Label. For explanation of it's format see below.
+
 
 ```
 DEFINE BARCODE BARCODE1   02<PADLEFT(<*EAN*>,14,0)>20<PADLEFT(<*VARIANT*>,2,0)>15<EXPIRYDATE(yy)><EXPIRYDATE(MM)><EXPIRYDATE(dd)>37<*QUANTITY^0000*>^10<*BATCH_NUMBER*>
