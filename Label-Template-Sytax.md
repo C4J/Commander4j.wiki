@@ -39,3 +39,4 @@ Subset C supports numbers only. It must have an even number of digits.
 ```
 DEFINE BARCODE END        *END*
 ```
+This is used to indicate the end of the DEFINE section of the label.
