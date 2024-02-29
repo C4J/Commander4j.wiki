@@ -1,0 +1,13 @@
+```
+DEFINE BARCODE BARCODE1   02<PADLEFT(<*EAN*>,14,0)>20<PADLEFT(<*VARIANT*>,2,0)>15<EXPIRYDATE(yy)><EXPIRYDATE(MM)><EXPIRYDATE(dd)>37<*QUANTITY^0000*>^10<*BATCH_NUMBER*>
+```
+This line is used to create a barcode variable. You may wonder why you cannot use the same string to print the label and skip this step. The reason that using the Zebra ZPL language, when encoding in the Code 128 barcode symbology you need to determine what type of data is in the barcode. Numeric data can be compressed when it appears in pairs (even number) of characters. Alphabetic characters have to use a different encoding.
+
+So - the purpose of the DEFINE BARCODE directive it to let Commander4j look at the complete barcode string in advance and insert the appropriate commands to switch Code Sets before the data is sent to the barcode printer.
+
+DEFINE BARCODE BARCODE2   00<*SSCC*>
+DEFINE BARCODE FNC1       >8
+DEFINE BARCODE CODEA      >9
+DEFINE BARCODE CODEB      >6
+DEFINE BARCODE CODEC      >;
+DEFINE BARCODE END        *END*
