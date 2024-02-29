@@ -5,6 +5,8 @@ This line is used to create a barcode variable. You may wonder why you cannot us
 
 So - the purpose of the DEFINE BARCODE directive it to let Commander4j look at the complete barcode string in advance and insert the appropriate commands to switch Code Sets before the data is sent to the barcode printer.
 
+The Printer Commands which are used to switch between modes are also defined below.
+
 ```
 DEFINE BARCODE BARCODE2   00<*SSCC*>
 ```
@@ -16,14 +18,17 @@ DEFINE BARCODE FNC1       >8
 ```
 DEFINE BARCODE CODEA      >9
 ```
+Subset A supports numbers, upper-case letters, and control characters, such as tab and new-line
 
 ```
 DEFINE BARCODE CODEB      >6
 ```
+Subset B supports numbers, upper- and lower-case letters and some additional characters.
 
 ```
 DEFINE BARCODE CODEC      >;
 ```
+Subset C supports numbers only. It must have an even number of digits.
 
 ```
 DEFINE BARCODE END        *END*
