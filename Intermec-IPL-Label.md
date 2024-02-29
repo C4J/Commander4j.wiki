@@ -1,3 +1,9 @@
+In the code below you will find a mix of standard Intermec IPL Printer Commands and Commander4j specific instructions, plus some comments.
+For information on the IPL commands see the [[Useful Information]] page. There is a list of commands which can be included in the [[Label Template Sytax]] document
+
+
+$\color{yellow}{\textsf{Pallet Label - Intermec - IPL - 200dpi}}$
+
 ```
 SUPPRESS ASCII ENCODE
 <STX>R<ETX>
