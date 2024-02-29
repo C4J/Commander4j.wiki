@@ -14,6 +14,7 @@ DEFINE BARCODE BARCODE2   00<*SSCC*>
 ```
 DEFINE BARCODE FNC1       >8
 ```
+FNC1 is required only at the end of variable length data section. It is not required as the last character in the bar code.
 
 ```
 DEFINE BARCODE CODEA      >9
