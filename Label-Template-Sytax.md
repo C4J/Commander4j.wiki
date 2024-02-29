@@ -10,6 +10,7 @@ The Printer Commands which are used to switch between modes are also defined bel
 ```
 DEFINE BARCODE BARCODE2   00<*SSCC*>
 ```
+This is another example of a barcode variable.
 
 ```
 DEFINE BARCODE FNC1       >8
