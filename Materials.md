@@ -5,4 +5,13 @@ The material database is arguably the most important part of the system and you 
 
 <img width="500" alt="Material edit" src="https://github.com/C4J/Commander4j/assets/20553038/eb55e9df-bc11-4bc3-83a8-d77c42d58786">
 
+In addition to the data fields shown above you should notice the buttons to the right which allow you to enter additional information.
+
+[[Material Batches]]
+[[Unit of Measure]]
+[[Material Locations]]
+[[Customer Data]]
+[Data IDs]
+
+
 
