@@ -24,9 +24,9 @@ There are two methods to print a label depending on the type or printer/labeller
 
 <br>
 <img width="799" alt="Pallet_Label_Preview2" src="https://github.com/C4J/Commander4j/assets/20553038/c3b9de96-8e09-4946-9288-bdad9ce7ffe0">
-<br>
+<br><br>
 An example of a pallet label printed on a Zebra XiIII Plus (300dpi)
-<br>
+<br><br>
 
 ![Zebra_Printed_Label](https://github.com/C4J/Commander4j/assets/20553038/84d12a62-142a-4c2a-aa3b-7ca2b10ab483)
 
