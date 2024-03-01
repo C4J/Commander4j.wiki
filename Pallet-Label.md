@@ -28,6 +28,8 @@ There are two methods to print a label depending on the type or printer/labeller
 An example of a pallet label printed on a Zebra XiIII Plus (300dpi)
 <br><br>
 
+<img width="970" alt="Zebra_Intermec_Pallet" src="https://github.com/C4J/Commander4j/assets/20553038/9c543acb-bd78-4fc5-9e6b-c7cbbf6b7017">
+
 ![Zebra_Printed_Label](https://github.com/C4J/Commander4j/assets/20553038/84d12a62-142a-4c2a-aa3b-7ca2b10ab483)
 <br><br>
 Labels designed for barcode printers rather than general reports are defined within the Labels folder. For example label definitions look at the [[Label Template Syntax]] page.
