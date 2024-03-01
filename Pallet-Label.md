@@ -4,7 +4,7 @@ See also [[Production Declaration]] and [[Production Confirmation]]
 <br><br>
 The above screen is used to print Pallet Labels (labels which include a unique Serial Shipping Container Code - SSCC). The number sequence used is define in the [[System Keys]] screen.
 <br><br>
-There are two methods to print a label depending on the type or printer/labeller that you want to use and this is described in the [[Pallet Label Printing]] page.
+There are two methods to print a label depending on the type or printer/labeller that you want to use and this is described in the [[Pallet Label]] page.
 <br><br>
 
 | Field | Description |
