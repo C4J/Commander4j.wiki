@@ -48,8 +48,6 @@ Base data needs to be entered into the system before the application will be abl
 ## Configuration
 * [[System Keys]]
 * [[Modules]]
-* [[Pallet Label Printing]]
-* [[Case Label Printing]]
 * [[Barcode Labels]]
 * [[Menu Maintenance]]
 * [[Toolbar Maintenance]]
