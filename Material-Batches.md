@@ -1,4 +1,4 @@
-The Material Batches table is populated automatically when you use the Production Declaration function to print a Pallet Label
+The Material Batches table is populated automatically when you use the [[Production Declaration]] function to print a [[Pallet Label]] or [[Case Label]]
 
 <img width="615" alt="Material batches" src="https://github.com/C4J/Commander4j/assets/20553038/4a86fe1b-e757-4279-aac9-ed623700f291">
 
