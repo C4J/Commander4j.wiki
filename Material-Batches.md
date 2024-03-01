@@ -1,4 +1,6 @@
-The Material Batches table is populated automatically when you use the [[Production Declaration]] function to print a [[Pallet Label]] or [[Case Label]]
+The Material Batches table is populated automatically when you use the [[Production Declaration]] function to print a [[Pallet Label]] or [[Case Label]]. It is important to understand the differences in the two modes in which the system can manage Expiry Dates. 
+
+See the key called **EXPIRY DATE MODE** in the [[System Keys]] screen.
 
 <img width="615" alt="Material batches" src="https://github.com/C4J/Commander4j/assets/20553038/4a86fe1b-e757-4279-aac9-ed623700f291">
 
