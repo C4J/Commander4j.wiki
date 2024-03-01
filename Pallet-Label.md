@@ -27,7 +27,7 @@ There are two methods to print a label depending on the type or printer/labeller
 <br><br>
 Examples of a pallet labels
 
-Zebra XiIII Plus (300dpi) LEFT                     Intermec IPL (200dpi) RIGHT
+Zebra XiIII Plus (300dpi) **left** and Intermec IPL (200dpi) **right**
 <br><br>
 
 <img width="970" alt="Zebra_Intermec_Pallet" src="https://github.com/C4J/Commander4j/assets/20553038/9c543acb-bd78-4fc5-9e6b-c7cbbf6b7017">
