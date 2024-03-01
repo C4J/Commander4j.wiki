@@ -8,9 +8,13 @@ The material database is arguably the most important part of the system and you 
 In addition to the data fields shown above you should notice the buttons to the right which allow you to enter additional information.
 
 [[Material Batches]]
-[[Unit of Measure]]
+
+[[Units of Measure]]
+
 [[Material Locations]]
+
 [[Customer Data]]
+
 [Data IDs]
 
 
