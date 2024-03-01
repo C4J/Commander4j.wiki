@@ -1,3 +1,6 @@
+Sometimes you may find a situation where you make a single product but supply it to multiple customers. When you produce labels for this material it is a common requirement that the label contain that customers part number, in addition to or instead of your internal material code.
+
+
 <img width="887" alt="Customer_Data1" src="https://github.com/C4J/Commander4j/assets/20553038/b24023ea-999a-478b-badb-b4a3d1562c18">
 
 
