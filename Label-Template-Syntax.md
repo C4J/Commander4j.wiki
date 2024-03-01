@@ -1,4 +1,4 @@
-See [[Zebra ZPL Label]] for a label designed for a Zebra Pallet Label. For explanation of it's format see below.
+See [[Zebra ZPL Label]] for a label designed for a Zebra Pallet Label or [[Intermec IPL Label]] for a label designed using the IPL language. For explanation of it's format see below.
 
 
 ```
