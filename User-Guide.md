@@ -48,7 +48,6 @@ Base data needs to be entered into the system before the application will be abl
 ## Configuration
 * [[System Keys]]
 * [[Modules]]
-* [[Barcode Labels]]
 * [[Menu Maintenance]]
 * [[Toolbar Maintenance]]
 * [[Scanner Menu Maintenance]]
