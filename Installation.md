@@ -55,6 +55,7 @@ General recommendations. If we assume that your just wanting to get the applicat
 Run the appropriate installer for your operating system.
 <br><br>
 <img width="364" alt="Install2" src="https://github.com/C4J/Commander4j/assets/20553038/84843bac-e41a-4a24-9f8d-73dcd0a83d6a">
+
 Review the license agreement.
 <br><br>
 <img width="364" alt="Install3" src="https://github.com/C4J/Commander4j/assets/20553038/a9163704-23fa-4362-a44d-1f3215b64604">
