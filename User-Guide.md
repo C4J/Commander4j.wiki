@@ -56,7 +56,8 @@ Base data needs to be entered into the system before the application will be abl
 	
 ## Interfaces
 * [[Interface Admin]]
-* [[Interface Example Data Flow]]
+* [[Interface Example Data Flow]] (Automatic Pallet Labelling)
+* [[Interface Example Data Flow 2]] (Automatic Pallet Labelling)
 * [[Message Formats]]
 
 ## User Reports
