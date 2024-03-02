@@ -1,6 +1,6 @@
 The customer database is defined so that you can customise the label layout and contents. You can print the customer name on a label, alter the batch format and override the default system label by specifying an alternative modile id from the [[Modules]] configuration.
 
-See [[Pallet Label Printing]]
+See [[Pallet Label]]
 
 <img width="477" alt="CustomerAdmin1" src="https://github.com/C4J/Commander4j/assets/20553038/bdc9c740-569c-4ef7-9d0c-7e9e95d3986c">
 <br><br>
