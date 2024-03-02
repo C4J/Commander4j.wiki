@@ -10,7 +10,8 @@ In order to create the service we need to run a program from the Command Prompt 
 You will then need to confirm that you want to run the program with admin permissions.
 
 <br><br>
-<img width="754" alt="Service_Install" src="https://github.com/C4J/Commander4j/assets/20553038/03f67af0-3561-470c-97a7-6a3872f7e9ea">
+<img width="759" alt="Service_Install" src="https://github.com/C4J/Commander4j/assets/20553038/f6870fc1-0912-4d3f-a7a3-1916189b8a21">
+
 <br>
 When the command prompt (terminal) is opened you will see a window like the one shown below.
 We now need to change into the folder where we installed Commander4j. To do this we use the CD "change directory command" like this
