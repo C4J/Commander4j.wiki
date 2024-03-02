@@ -39,4 +39,6 @@ By default the service we have just created is running under a local system acco
 Lastly but very importantly we need to tell the interface service which of the host (database) connections to use. 
 <br><br>
 
+Each interface service (windows service) can only process messages for a single database, therefore, if you have more than one commander4j database then you will need to install addition copies of the software into different directories.
+
 
