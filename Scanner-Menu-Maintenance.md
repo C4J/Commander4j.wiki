@@ -1,1 +1,3 @@
+When you initially install the application it will create a default menu for the web interface (used by wireless barcode scanners). However you can customise the system using the Toolar Maintenance screen. You should note that the updates you apply will only be visible when you logout and log back into the web application. Also you should note that the actual menu options which are displayed to you when you logon are also dependent on the permissions assigned.
+
 <img width="786" alt="RF_Menu_Maintenance" src="https://github.com/C4J/Commander4j/assets/20553038/e3dc440d-0c01-4582-bf9e-fdb3f403fdab">
