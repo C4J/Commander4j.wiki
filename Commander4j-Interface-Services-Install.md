@@ -40,6 +40,9 @@ By default the service we have just created is running under a local system acco
 
 <br><br>
 <img width="880" alt="Services4" src="https://github.com/C4J/Commander4j/assets/20553038/11ecf959-e650-425a-8951-b655236d10c8">
+<br>
+Lastly but very importantly we need to tell the interface service which of the host (database) connections to use. 
 
+<br><br>
 
 
