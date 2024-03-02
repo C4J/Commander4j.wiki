@@ -56,6 +56,7 @@ Base data needs to be entered into the system before the application will be abl
 	
 ## Interfaces
 * [[Interface Admin]]
+* [[Interface Example Data Flow]]
 * [[Message Formats]]
 
 ## User Reports
