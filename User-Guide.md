@@ -1,6 +1,3 @@
-## Basics
-* [[Getting Started]]
-	
 ## Base Data
 Base data needs to be entered into the system before the application will be able to be used fully.
 <br>
