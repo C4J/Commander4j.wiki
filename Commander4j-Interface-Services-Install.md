@@ -1,10 +1,25 @@
+## Windows Service Installation
+
 <img width="596" alt="Command_Prompt_Adminstrator" src="https://github.com/C4J/Commander4j/assets/20553038/191acfbe-b2af-409e-8dc3-b0f1afaec191">
+<br>
+In order to create the service we need to run a program from the Command Prompt with Administrator permissions. From the Start menu start typing "Command" and when the Command Prompt option appears select the "Run as Administrator" option.
 
 <br><br>
 <img width="342" alt="Command_Prompt_Confirm" src="https://github.com/C4J/Commander4j/assets/20553038/2fc5ae2f-7d41-463e-8664-d7c55d0fc3e4">
+<br>
+You will then need to confirm that you want to run the program with admin permissions.
 
 <br><br>
 <img width="754" alt="Service_Install" src="https://github.com/C4J/Commander4j/assets/20553038/03f67af0-3561-470c-97a7-6a3872f7e9ea">
+<br>
+When the command prompt (terminal) is opened you will see a window like the one shown below.
+We now need to change into the folder where we installed Commander4j. To do this we use the CD "change directory command" like this
+
+CD \Commander4j
+
+Once you have changed into the folder we need to run the program Service4j with 2 parameters.
+
+service4j /install 
 
 <br><br>
 <img width="587" alt="Services1" src="https://github.com/C4J/Commander4j/assets/20553038/f9084d1a-d7da-4d09-bab6-230331cc2b31">
