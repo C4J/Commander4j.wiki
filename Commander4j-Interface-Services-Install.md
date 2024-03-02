@@ -5,7 +5,7 @@
 In order to create the service we need to run a program from the Command Prompt with Administrator permissions. From the Start menu start typing "Command" and when the Command Prompt option appears select the "Run as Administrator" option.
 
 <br><br>
-<img width="342" alt="Command_Prompt_Confirm" src="https://github.com/C4J/Commander4j/assets/20553038/2fc5ae2f-7d41-463e-8664-d7c55d0fc3e4">
+<img width="342" alt="Command_Prompt_Confirm" src="https://github.com/C4J/Commander4j/assets/20553038/606007a1-c6c9-4109-b4fa-dac050724112">
 <br>
 You will then need to confirm that you want to run the program with admin permissions.
 
@@ -15,11 +15,11 @@ You will then need to confirm that you want to run the program with admin permis
 When the command prompt (terminal) is opened you will see a window like the one shown below.
 We now need to change into the folder where we installed Commander4j. To do this we use the CD "change directory command" like this
 
-CD \Commander4j
+**CD \Commander4j**
 
 Once you have changed into the folder we need to run the program Service4j with 2 parameters.
 
-service4j /install Commander4j_Interfaces
+**service4j /install Commander4j_Interfaces**
 
 In the example above we have used a parameter called "Commander4j_Interfaces" but we could have chosen a different name as long as it did not contain any spaces. If you planning to install more than one copy of Commander4j on the server you may choose to use a different names.
 
