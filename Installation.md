@@ -51,16 +51,16 @@ General recommendations. If we assume that your just wanting to get the applicat
    On a server select the "Full" install option from the setup screen - normally a users PC will require the "Workstation" install.
 
 <img width="364" alt="Install1" src="https://github.com/C4J/Commander4j/assets/20553038/2137479a-1a30-45ea-9bb5-dcd8dd8e8adb">
-
+<br>
 Run the appropriate installer for your operating system.
 <br><br>
 <img width="364" alt="Install2" src="https://github.com/C4J/Commander4j/assets/20553038/84843bac-e41a-4a24-9f8d-73dcd0a83d6a">
-
-Review the license agreement.
+<br>
+Review and agree the licence agreement.
 <br><br>
 <img width="364" alt="Install3" src="https://github.com/C4J/Commander4j/assets/20553038/a9163704-23fa-4362-a44d-1f3215b64604">
-
-Select the preferred installation folder.
+<br>
+Select the install destination.
 <br><br>
 <img width="364" alt="Install4" src="https://github.com/C4J/Commander4j/assets/20553038/60d59ee1-ea57-40e3-a4a5-d1c06afdad18">
 
