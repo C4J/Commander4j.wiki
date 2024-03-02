@@ -58,3 +58,6 @@ You can monitor the status of messages using the Interface Log screen.
 <br><br>
 
 The interfaces can be run from within the Desktop application for testing but you would normally run them as a background process (service in Windows). See [[Install Interface Services]]
+<br><br>
+<img width="802" alt="Interfaces_Manual" src="https://github.com/C4J/Commander4j/assets/20553038/0ae63b3a-c0a3-478d-965a-ac422bbb1479">
+
