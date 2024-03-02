@@ -12,12 +12,11 @@ You will then need to confirm that you want to run the program with admin permis
 <br>
 When the command prompt (terminal) is opened you will see a window like the one shown below.
 We now need to change into the folder where we installed Commander4j. To do this we use the CD "change directory command" like this
+<br><br>
 
-$\color{red}{\textsf{CD \Commander4j}}$
+<code style="color : yellow">CD \Commander4j</code>
 
 Once you have changed into the folder we need to run the program Service4j with 2 parameters.
-
-$\color{red}{\textsf{service4j /install Commander4j}}$_$\color{red}{\textsf{Interfaces}}$
 
 <code style="color : yellow">service4j /install Commander4j_Interfaces</code>
 
