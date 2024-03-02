@@ -64,7 +64,7 @@ Select the install destination.
 <br><br>
 <img width="364" alt="Install4" src="https://github.com/C4J/Commander4j/assets/20553038/60d59ee1-ea57-40e3-a4a5-d1c06afdad18">
 <br>
-Choose the appropriate install type. Choose **Full** if your installing the main machine (server) which will run the interfaces and choose **Workstation** for every other machine.
+Choose the appropriate install type. Choose Full if your installing the main machine (server) which will run the interfaces and choose Workstation for every other machine.
 <br><br>
 <img width="364" alt="Install5" src="https://github.com/C4J/Commander4j/assets/20553038/1d6d26e4-a5f2-436c-99b3-6a37d8fd4cea">
 
