@@ -50,6 +50,27 @@ General recommendations. If we assume that your just wanting to get the applicat
    This can be downloaded from [http://www.commander4j.com Commander4j Website]
    On a server select the "Full" install option from the setup screen - normally a users PC will require the "Workstation" install.
 
+<img width="364" alt="Install1" src="https://github.com/C4J/Commander4j/assets/20553038/2137479a-1a30-45ea-9bb5-dcd8dd8e8adb">
+<br><br>
+<img width="364" alt="Install2" src="https://github.com/C4J/Commander4j/assets/20553038/84843bac-e41a-4a24-9f8d-73dcd0a83d6a">
+
+<br><br>
+<img width="364" alt="Install3" src="https://github.com/C4J/Commander4j/assets/20553038/a9163704-23fa-4362-a44d-1f3215b64604">
+
+<br><br>
+<img width="364" alt="Install4" src="https://github.com/C4J/Commander4j/assets/20553038/60d59ee1-ea57-40e3-a4a5-d1c06afdad18">
+
+<br><br>
+<img width="364" alt="Install5" src="https://github.com/C4J/Commander4j/assets/20553038/1d6d26e4-a5f2-436c-99b3-6a37d8fd4cea">
+
+<br><br>
+<img width="364" alt="Install6" src="https://github.com/C4J/Commander4j/assets/20553038/163edfb1-2e3e-4e82-8c62-834d714f7864">
+
+<br><br>
+<img width="364" alt="Install7" src="https://github.com/C4J/Commander4j/assets/20553038/35011ece-9083-45ff-afd7-ba7590c12a1a">
+
+<br><br>
+
 ### Configure Commander4j
 * Setup Hosts (Database Connections)
   When commander is initially installed you will find a number of dummy database connections are already defined. You may find it easier to amend 
