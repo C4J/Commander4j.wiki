@@ -72,10 +72,12 @@ Select Full if your installing the main machine (server) which will run the inte
 Amend the name of the folder shortcut if needed. Typically you would change the name if you wanted to install more than one copy of the software on the same computer.
 <br><br>
 <img width="364" alt="Install6" src="https://github.com/C4J/Commander4j/assets/20553038/163edfb1-2e3e-4e82-8c62-834d714f7864">
-
+<br>
+Allow the installer to copy files to the destination.
 <br><br>
 <img width="364" alt="Install7" src="https://github.com/C4J/Commander4j/assets/20553038/35011ece-9083-45ff-afd7-ba7590c12a1a">
-
+<br>
+The software is now installed.
 <br><br>
 
 ### Configure Commander4j
