@@ -11,4 +11,4 @@ The options marked with green relate to the printing process. You can choose to 
 
 <img width="800" alt="Pallet label1" src="https://github.com/C4J/Commander4j/assets/20553038/8a5168f6-76ef-4ddf-b151-530d681ab618">
 <br><br>
-You should note that the method by which a label is printed can be modified. You have a **Standard** report which is visible on screen and can be sent to any printer queue or you can have **Label** report which is intended for specific barcode printers and cannot be previewed on screen. See [[Pallet Label Printing]] and [[Customising]] for more information.
+You should note that the method by which a label is printed can be modified. You have a **Standard** report which is visible on screen and can be sent to any printer queue or you can have **Label** report which is intended for specific barcode printers and cannot be previewed on screen. See [[Pallet Label]] and [[Customising]] for more information.
