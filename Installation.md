@@ -100,6 +100,6 @@ The 1st step is to install and/or identify the database software that you plan t
  You can now confirm that this is working by opening the url http://servername:8080/b6web/
 
 ### Create Commander4j Services
-   See [[Commander4j Interface Services Install]]
+   See [[Install Interface Services]]
 ### Install Local Middleware
 ### Install Print Queues
