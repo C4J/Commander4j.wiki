@@ -11,7 +11,6 @@ You will then need to confirm that you want to run the program with admin permis
 
 <br><br>
 <img width="759" alt="Service_Install" src="https://github.com/C4J/Commander4j/assets/20553038/f6870fc1-0912-4d3f-a7a3-1916189b8a21">
-
 <br>
 When the command prompt (terminal) is opened you will see a window like the one shown below.
 We now need to change into the folder where we installed Commander4j. To do this we use the CD "change directory command" like this
@@ -26,13 +25,11 @@ In the example above we have used a parameter called "Commander4j_Interfaces" bu
 
 <br><br>
 <img width="587" alt="Services1" src="https://github.com/C4J/Commander4j/assets/20553038/f9084d1a-d7da-4d09-bab6-230331cc2b31">
-
 <br>
 We now need to make some changes to the service we have created so that it will have the necessary permission to read and write files on the local hard disk and possibly your network. Run the Services app from the Start menu.
 
 <br><br>
 <img width="577" alt="Services2" src="https://github.com/C4J/Commander4j/assets/20553038/189d4e4d-861d-4f94-9ff7-e0d9a01f207e">
-
 <br>
 In the Services app you will see the names of the services listed (typically in alphabetical order). Find the service we just created "Commander4j_Interfaces" 
 
