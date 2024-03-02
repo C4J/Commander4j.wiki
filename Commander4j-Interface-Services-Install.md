@@ -17,7 +17,9 @@ $\color{red}{\textsf{CD \Commander4j}}$
 
 Once you have changed into the folder we need to run the program Service4j with 2 parameters.
 
-$\color{red}{\textsf{service4j /install Commander4j_Interfaces}}$
+$\color{red}{\textsf{service4j /install Commander4j}}$_$\color{red}{\textsf{Interfaces}}$
+
+<code style="color : yellow">service4j /install Commander4j_Interfaces</code>
 
 In the example above we have used a parameter called "Commander4j_Interfaces" but we could have chosen a different name as long as it did not contain any spaces. If you planning to install more than one copy of Commander4j on the server you may choose to use a different names.
 <br><br>
