@@ -14,7 +14,7 @@ When the command prompt (terminal) is opened you will see a window like the one 
 We now need to change into the folder where we installed Commander4j. To do this we use the CD "change directory command" like this
 <br><br>
 
-<code style="color : yellow">CD \Commander4j</code>
+<code style="color : yellow">cd \Commander4j</code>
 
 Once you have changed into the folder we need to run the program Service4j with 2 parameters.
 
