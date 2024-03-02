@@ -35,6 +35,8 @@ In the Services app you will see the names of the services listed (typically in 
 
 <br><br>
 <img width="304" alt="Services3" src="https://github.com/C4J/Commander4j/assets/20553038/052365bd-a331-48e2-8c41-aefe86e5c1ac">
+<br>
+By default the service we have just created is running under a local system account. If the interface service has to read and write messages to specific folders including network shares then we need to change the name of the account which the service logs on as to one that has permissions to read/write to those locations.
 
 <br><br>
 <img width="880" alt="Services4" src="https://github.com/C4J/Commander4j/assets/20553038/11ecf959-e650-425a-8951-b655236d10c8">
