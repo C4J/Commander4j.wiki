@@ -55,6 +55,6 @@ Some messages will only be produced if they meet additional criteria. If you loo
 You can monitor the status of messages using the Interface Log screen. 
 
 <img width="1000" alt="Interface_Admin4" src="https://github.com/C4J/Commander4j/assets/20553038/b152e662-3b26-4e4a-9438-35d1cc18b8ea">
-<br>
+<br><br>
 
 The interfaces can be run from within the Desktop application for testing but you would normally run them as a background process (service in Windows). See [[Install Interface Services]]
