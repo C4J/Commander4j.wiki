@@ -19,7 +19,9 @@ CD \Commander4j
 
 Once you have changed into the folder we need to run the program Service4j with 2 parameters.
 
-service4j /install 
+service4j /install Commander4j_Interfaces
+
+In the example above we have used a parameter called "Commander4j_Interfaces" but we could have chosen a different name as long as it did not contain any spaces. If you planning to install more than one copy of Commander4j on the server you may choose to use a different names.
 
 <br><br>
 <img width="587" alt="Services1" src="https://github.com/C4J/Commander4j/assets/20553038/f9084d1a-d7da-4d09-bab6-230331cc2b31">
