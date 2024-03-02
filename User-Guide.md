@@ -52,6 +52,7 @@ Base data needs to be entered into the system before the application will be abl
 * [[Toolbar Maintenance]]
 * [[Scanner Menu Maintenance]]
 * [[Language & Translations]]
+* [[Automatic Data Archiving]]
 	
 ## Interfaces
 * [[Interface Admin]]
