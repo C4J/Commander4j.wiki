@@ -134,7 +134,7 @@
 
 ```
 <?xml version="1.0" encoding="UTF-8"?><message>
-   <hostRef>WILIVE</hostRef>
+   <hostRef>DEMO</hostRef>
    <messageRef>CRID 100000000052491880</messageRef>
    <interfaceType>Process Order Status Change</interfaceType>
    <messageInformation>Process Order=005000335533</messageInformation>
