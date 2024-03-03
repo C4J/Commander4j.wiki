@@ -172,5 +172,27 @@
    </messageData>
 </message>
 ```
+## Pallet Move
+
+```
+<?xml version="1.0" encoding="UTF-8"?><message>
+   <hostRef>service</hostRef>
+   <messageRef>18763875</messageRef>
+   <interfaceType>Pallet Move</interfaceType>
+   <messageInformation>SSCC=350001615053666100</messageInformation>
+   <interfaceDirection>Input</interfaceDirection>
+   <messageDate>2024-03-03T16:23:38</messageDate>
+   <messageData>
+      <palletMove>
+         <pallet>
+            <sscc>350001615053666100</sscc>
+            <fromLocation>FACTORY1</fromLocation>
+            <moveAfterMake>Y</moveAfterMake>
+            <toLocation>FACTORY2</toLocation>
+         </pallet>
+      </palletMove>
+   </messageData>
+</message>
+```
 
 ## Production Declaration
