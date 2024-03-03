@@ -231,4 +231,24 @@
 </message>
 ```
 
+## Batch Status Change
+
+```
+<?xml version="1.0" encoding="UTF-8"?><message>
+   <hostRef>DEMO</hostRef>
+   <messageRef>ID 0000002754117823</messageRef>
+   <interfaceType>Batch Status Change</interfaceType>
+   <messageInformation>Material=43898974, Batch=4062093355</messageInformation>
+   <interfaceDirection>Input</interfaceDirection>
+   <messageDate>2024-03-03T12:33:36</messageDate>
+   <messageData>
+      <batchStatusChange>
+         <batch>4062093355</batch>
+         <material>43898974</material>
+         <status>Unrestricted</status>
+      </batchStatusChange>
+   </messageData>
+</message>
+```
+
 ## Production Declaration
