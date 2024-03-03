@@ -130,4 +130,24 @@
 ```
 # Input Messages
 
+## Process Order Status Change
+
+```
+<?xml version="1.0" encoding="UTF-8"?><message>
+   <hostRef>WILIVE</hostRef>
+   <messageRef>CRID 100000000052491880</messageRef>
+   <interfaceType>Process Order Status Change</interfaceType>
+   <messageInformation>Process Order=005000335533</messageInformation>
+   <interfaceDirection>Input</interfaceDirection>
+   <messageDate>2023-10-06T11:35:23</messageDate>
+   <messageData>
+      <processOrderStatusChange>
+         <orderNo>5000335533</orderNo>
+         <receipeId>100000000052491880</receipeId>
+         <status>Discarded</status>
+      </processOrderStatusChange>
+   </messageData>
+</message>
+```
+
 ## Production Declaration
