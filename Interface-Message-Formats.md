@@ -139,7 +139,6 @@
    </messageData>
 </message>
 ```
-## Pallet Move
 
 ## Material Definition
 
@@ -208,6 +207,8 @@
    </messageData>
 </message>
 ```
+
+## Pallet Move
 
 ```
 <?xml version="1.0" encoding="UTF-8"?><message>
