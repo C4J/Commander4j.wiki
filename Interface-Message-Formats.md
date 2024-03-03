@@ -150,4 +150,27 @@
 </message>
 ```
 
+## Pallet Status Change
+
+```
+<?xml version="1.0" encoding="UTF-8"?><message>
+   <hostRef>DEMO</hostRef>
+   <messageRef>ID 0000002754166783</messageRef>
+   <interfaceType>Pallet Status Change</interfaceType>
+   <messageInformation>TransferSchedule=0000002754166783</messageInformation>
+   <interfaceDirection>Input</interfaceDirection>
+   <messageDate>2024-03-03T16:34:58</messageDate>
+   <messageData>
+      <palletStatusChange>
+         <sscc/>
+         <status>Unrestricted</status>
+         <update>
+            <sscc/>
+            <status>Unrestricted</status>
+         </update>
+      </palletStatusChange>
+   </messageData>
+</message>
+```
+
 ## Production Declaration
