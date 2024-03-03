@@ -61,73 +61,7 @@
 </message>
 ```
 
-## Material Definition
 
-```
-<?xml version="1.0" encoding="UTF-8"?><message>
-   <plant>1234</plant>
-   <warehouse>001</warehouse>
-   <hostRef>DEMO</hostRef>
-   <interfaceType>Material Definition</interfaceType>
-   <interfaceDirection>Input</interfaceDirection>
-   <messageRef>DOCNUM 2752685867</messageRef>
-   <messageInformation>Material=12249278/FERT</messageInformation>
-   <messageDate>2024-03-01T13:03:09</messageDate>
-   <messageData>
-      <materialDefinition>
-         <material>12249278</material>
-         <old_material/>
-         <materialType>FERT</materialType>
-         <base_uom>EA</base_uom>
-         <gross_weight>90.000</gross_weight>
-         <net_weight>85.000</net_weight>
-         <weight_uom>GRM</weight_uom>
-         <description>Reverse Ratcheting Router</description>
-         <enabled>Y</enabled>
-         <equipment_Type/>
-         <shelf_life>24</shelf_life>
-         <shelf_life_uom>M</shelf_life_uom>
-         <shelf_life_rule>+</shelf_life_rule>
-         <materialUOMDefinition>
-            <uom>LR</uom>
-            <ean/>
-            <variant/>
-            <numerator>576</numerator>
-            <denominator>1</denominator>
-         </materialUOMDefinition>
-         <materialUOMDefinition>
-            <uom>ZZ2</uom>
-            <ean/>
-            <variant/>
-            <numerator>24</numerator>
-            <denominator>1</denominator>
-         </materialUOMDefinition>
-         <materialUOMDefinition>
-            <uom>EA</uom>
-            <ean>07613034588241</ean>
-            <variant>01</variant>
-            <numerator>1</numerator>
-            <denominator>1</denominator>
-         </materialUOMDefinition>
-         <materialUOMDefinition>
-            <uom>CS</uom>
-            <ean>07613034588258</ean>
-            <variant>01</variant>
-            <numerator>24</numerator>
-            <denominator>1</denominator>
-         </materialUOMDefinition>
-         <materialUOMDefinition>
-            <uom>D97</uom>
-            <ean>07613034754530</ean>
-            <variant>00</variant>
-            <numerator>4032</numerator>
-            <denominator>1</denominator>
-         </materialUOMDefinition>
-         <validLocations/>
-      </materialDefinition>
-   </messageData>
-</message>
-```
 # Input Messages
 
 ## Process Order
@@ -206,6 +140,74 @@
 </message>
 ```
 ## Pallet Move
+
+## Material Definition
+
+```
+<?xml version="1.0" encoding="UTF-8"?><message>
+   <plant>1234</plant>
+   <warehouse>001</warehouse>
+   <hostRef>DEMO</hostRef>
+   <interfaceType>Material Definition</interfaceType>
+   <interfaceDirection>Input</interfaceDirection>
+   <messageRef>DOCNUM 2752685867</messageRef>
+   <messageInformation>Material=12249278/FERT</messageInformation>
+   <messageDate>2024-03-01T13:03:09</messageDate>
+   <messageData>
+      <materialDefinition>
+         <material>12249278</material>
+         <old_material/>
+         <materialType>FERT</materialType>
+         <base_uom>EA</base_uom>
+         <gross_weight>90.000</gross_weight>
+         <net_weight>85.000</net_weight>
+         <weight_uom>GRM</weight_uom>
+         <description>Reverse Ratcheting Router</description>
+         <enabled>Y</enabled>
+         <equipment_Type/>
+         <shelf_life>24</shelf_life>
+         <shelf_life_uom>M</shelf_life_uom>
+         <shelf_life_rule>+</shelf_life_rule>
+         <materialUOMDefinition>
+            <uom>LR</uom>
+            <ean/>
+            <variant/>
+            <numerator>576</numerator>
+            <denominator>1</denominator>
+         </materialUOMDefinition>
+         <materialUOMDefinition>
+            <uom>ZZ2</uom>
+            <ean/>
+            <variant/>
+            <numerator>24</numerator>
+            <denominator>1</denominator>
+         </materialUOMDefinition>
+         <materialUOMDefinition>
+            <uom>EA</uom>
+            <ean>07613034588241</ean>
+            <variant>01</variant>
+            <numerator>1</numerator>
+            <denominator>1</denominator>
+         </materialUOMDefinition>
+         <materialUOMDefinition>
+            <uom>CS</uom>
+            <ean>07613034588258</ean>
+            <variant>01</variant>
+            <numerator>24</numerator>
+            <denominator>1</denominator>
+         </materialUOMDefinition>
+         <materialUOMDefinition>
+            <uom>D97</uom>
+            <ean>07613034754530</ean>
+            <variant>00</variant>
+            <numerator>4032</numerator>
+            <denominator>1</denominator>
+         </materialUOMDefinition>
+         <validLocations/>
+      </materialDefinition>
+   </messageData>
+</message>
+```
 
 ```
 <?xml version="1.0" encoding="UTF-8"?><message>
