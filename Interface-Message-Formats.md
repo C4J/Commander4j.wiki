@@ -130,6 +130,39 @@
 ```
 # Input Messages
 
+## Process Order
+```
+<?xml version="1.0" encoding="UTF-8"?><message>
+   <plant>1234</plant>
+   <hostRef>DEMO</hostRef>
+   <messageRef>CRID 20240303155409</messageRef>
+   <interfaceType>Process Order</interfaceType>
+   <messageInformation>Process Order=28998413</messageInformation>
+   <interfaceDirection>Input</interfaceDirection>
+   <messageDate>2024-03-03T15:54:11</messageDate>
+   <messageData>
+      <processOrder>
+         <orderNo>28998413</orderNo>
+         <receipeId>100000000053478322</receipeId>
+         <dueDate>2024-03-03T20:27:35</dueDate>
+         <status>Ready</status>
+         <plant>0933</plant>
+         <warehouse>734</warehouse>
+         <storageLocation>0001</storageLocation>
+         <storageBin>P3OSL</storageBin>
+         <storageType>141</storageType>
+         <location>FACTORY1</location>
+         <material>44066725</material>
+         <description>Flux Capacitor</description>
+         <requiredQuantity>48480</requiredQuantity>
+         <requiredUom>KG</requiredUom>
+         <defaultPalletStatus>Unrestricted</defaultPalletStatus>
+         <requiredResource>TP3OSL</requiredResource>
+      </processOrder>
+   </messageData>
+</message>
+```
+
 ## Process Order Status Change
 
 ```
