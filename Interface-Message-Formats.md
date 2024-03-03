@@ -66,7 +66,8 @@
 
 ## Process Order
 ```
-<?xml version="1.0" encoding="UTF-8"?><message>
+<?xml version="1.0" encoding="UTF-8"?>
+<message>
    <plant>1234</plant>
    <hostRef>DEMO</hostRef>
    <messageRef>CRID 20240303155409</messageRef>
@@ -100,7 +101,8 @@
 ## Process Order Status Change
 
 ```
-<?xml version="1.0" encoding="UTF-8"?><message>
+<?xml version="1.0" encoding="UTF-8"?>
+<message>
    <hostRef>DEMO</hostRef>
    <messageRef>CRID 100000000052491880</messageRef>
    <interfaceType>Process Order Status Change</interfaceType>
@@ -120,7 +122,8 @@
 ## Pallet Status Change
 
 ```
-<?xml version="1.0" encoding="UTF-8"?><message>
+<?xml version="1.0" encoding="UTF-8"?>
+<message>
    <hostRef>DEMO</hostRef>
    <messageRef>ID 0000002754166783</messageRef>
    <interfaceType>Pallet Status Change</interfaceType>
@@ -143,7 +146,8 @@
 ## Material Definition
 
 ```
-<?xml version="1.0" encoding="UTF-8"?><message>
+<?xml version="1.0" encoding="UTF-8"?>
+<message>
    <plant>1234</plant>
    <warehouse>001</warehouse>
    <hostRef>DEMO</hostRef>
@@ -211,7 +215,8 @@
 ## Pallet Move
 
 ```
-<?xml version="1.0" encoding="UTF-8"?><message>
+<?xml version="1.0" encoding="UTF-8"?>
+<message>
    <hostRef>service</hostRef>
    <messageRef>18763875</messageRef>
    <interfaceType>Pallet Move</interfaceType>
@@ -234,7 +239,8 @@
 ## Batch Status Change
 
 ```
-<?xml version="1.0" encoding="UTF-8"?><message>
+<?xml version="1.0" encoding="UTF-8"?>
+<message>
    <hostRef>DEMO</hostRef>
    <messageRef>ID 0000002754117823</messageRef>
    <interfaceType>Batch Status Change</interfaceType>
