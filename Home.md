@@ -4,6 +4,7 @@
 * [[Overview]]
 * [[Getting Started]]
 * [[User Guide]]
+* [[Example Screens]]
 * [[Useful Information]]
 * [[Utilities]]
 
