@@ -6,6 +6,7 @@ Commander4j has number of roles.<br>
 * Provides interfaces to automatic labellers, e.g. Logopak, Intermec, Zebra, Printronix etc.
 * Generation of despatching documentation
 * Weight Checks
+* Waste Recording
 * Quality Control
 * Pallet History
 * Mobile Device Scanning
