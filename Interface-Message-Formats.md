@@ -2,7 +2,7 @@
 
 ## Production Declaration
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <message>
     <hostRef>service</hostRef>
@@ -65,7 +65,7 @@
 # Input Messages
 
 ## Process Order
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <message>
    <plant>1234</plant>
@@ -100,7 +100,7 @@
 
 ## Process Order Status Change
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <message>
    <hostRef>DEMO</hostRef>
@@ -121,7 +121,7 @@
 
 ## Pallet Status Change
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <message>
    <hostRef>DEMO</hostRef>
@@ -145,7 +145,7 @@
 
 ## Material Definition
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <message>
    <plant>1234</plant>
@@ -214,7 +214,7 @@
 
 ## Pallet Move
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <message>
    <hostRef>service</hostRef>
@@ -238,7 +238,7 @@
 
 ## Batch Status Change
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <message>
    <hostRef>DEMO</hostRef>
