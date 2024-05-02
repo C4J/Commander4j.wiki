@@ -6,7 +6,7 @@ If you select the latter option the data required for label printing will be exp
 
 The above screen shows the definition for the production line called "Line 1". You can see that a labeller has been assigned to it, however more that one labeller can be assigned to a single line if needed. When the operator assigns an order to the line the interface routine will create a file (CSV) for each of the labellers.
 
-You will also notice that there is something called Resources shown here. There is an attibute of a Process Order which can indicate which production line it needs to run on. By assigning one or more Resources to a production line you can validate that only those orders which are appropriate for a production line can be assigned to it.
+You will also notice that there is something called Resources shown here. There is an attibute of a Process Order which can indicate which production line it needs to run on. By assigning one or more Resources to a production line you can validate that only those orders which are appropriate for a production line can be assigned to it. See [[Required Resources]]. Note that only resources which have been assigned to a [[Process Orders]] will be in the available column.
 
 An additional level of control is also provided by nominating the workstation (computer names) which are allowed to assign orders to this line. This prevents an operator on Line 2 from accidentally assigning an order to Line 1.
 
