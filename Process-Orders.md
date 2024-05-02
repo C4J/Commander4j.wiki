@@ -12,7 +12,7 @@ The screen below shows the fields which are available within the order.
 
 The customer ID can be populated with "SELF" if your making product for your own brand. However it's also possible that you maybe making product for another customer. By specifying a customer code here you can influence the way that the labels are printed. If you check the [[Customers]] module you will see there are options to override the Pallet and Case Labels and choose an alternative batch format.
 
-There is a field called [[Required Resource]] which is typically used to identify some part of the factory which is being used to make this particular order. For example you might setup resouces called "LINE1", "LINE2" etc.
+There is a field called [[Required Resources]] which is typically used to identify some part of the factory which is being used to make this particular order. For example you might setup resouces called "LINE1", "LINE2" etc.
 
 
 
