@@ -1,4 +1,4 @@
-These screens are used to define the production lines and associated labelling machines. When you use the Label Print screen within C4J you can either opt to send data directly to a print queue - or you can assign the order to a production line.
+These screens are used to define the production lines and associated labelling machines. When you use the Label Print screen within C4J you can either opt to send data directly to a print queue - or you can assign the order to a production line. See [[Process Order Assign to Labeller]].
 
 If you select the latter option the data required for label printing will be exported as part of the Interfaces to a folder where it can be collected by an external program. This is the mechanism used by both the [AutoLab4j](https://github.com/C4J/Commander4j-AutoLab/wiki) and [Labeller](https://github.com/C4J/Commander4j-LabelServer/wiki) applications.
 
