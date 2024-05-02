@@ -15,3 +15,5 @@ An additional level of control is also provided by nominating the workstation (c
 
 The above screen shows the definition of a Labeller. All of this information is included in the data file which is created and exported to the external labelling application. That external application can then determine the properties of the labeller and send the data in the appropriate format.
 
+Of particular importance on this screen is the path where the interface should write the files. This should be a location which is accessible to the external labelling program.
+
