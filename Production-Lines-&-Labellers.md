@@ -4,5 +4,7 @@ If you select the latter option the data required for label printing will be exp
 
 <img width="1171" alt="ProductionLines" src="https://github.com/C4J/Commander4j/assets/20553038/1ba76a58-cd1b-4fa7-9e9f-57c28d63fa05">
 
+The above screen shows the definition for the production line called "Line 1". You can see that a labeller has been assigned to it, however more that one labeller can be assigned to a single line if needed. When the operator assigns an order to the line the interface routine will create a file (CSV) for each of the labellers.
+
 
 <img width="1048" alt="LabelPrinters" src="https://github.com/C4J/Commander4j/assets/20553038/4aa282f1-7d38-4a52-9bb5-323835cad785">
