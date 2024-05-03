@@ -13,6 +13,7 @@ Base data needs to be entered into the system before the application will be abl
 * [[Quality Control Decisions]]
 * [[Quality Control Reasons]]
 * [[Required Resources]]
+* [[Journeys]]
 
 ## Transactions
 
